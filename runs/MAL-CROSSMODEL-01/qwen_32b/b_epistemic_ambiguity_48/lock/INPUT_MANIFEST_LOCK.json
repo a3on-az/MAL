@@ -1,0 +1,11 @@
+{
+  "campaign_id": "MAL-CROSSMODEL-01",
+  "canonical_manifest_source": "/workspace/mal/runs/MAL-CROSSMODEL-01/b_epistemic_ambiguity_48/inputs/b_epistemic_ambiguity_48.jsonl",
+  "config_file": "/workspace/mal/runs/MAL-CROSSMODEL-01/qwen_32b/b_epistemic_ambiguity_48/run.yaml",
+  "generated_at_utc": "2026-05-04T03:57:12.362379+00:00",
+  "manifest_alias": "b_epistemic_ambiguity_48",
+  "materialization_status": "READY",
+  "model_alias": "qwen_32b",
+  "sha256": "26cdcdfd8cd8884df8643711a2126afbaa62fec9a11d2ff8691152142bef21aa",
+  "staged_manifest_copy": "/workspace/mal/runs/MAL-CROSSMODEL-01/qwen_32b/b_epistemic_ambiguity_48/inputs/b_epistemic_ambiguity_48.jsonl"
+}

@@ -1,0 +1,8 @@
+{
+  "campaign_id": "MAL-CROSSMODEL-01",
+  "canonical_source": "/workspace/mal/repos/MAL_CODEX_CONTEXT_MINIMAL/manifests/smoke_16.jsonl",
+  "manifest_alias": "smoke_16",
+  "sha256": "a87177e603b6194e3db4a5c21263ff5ea049596497fd222838862a2bb9e3ba19",
+  "staged_at_utc": "2026-05-04T03:57:12.311961+00:00",
+  "staged_copy": "/workspace/mal/runs/MAL-CROSSMODEL-01/smoke_16/inputs/smoke_16.jsonl"
+}

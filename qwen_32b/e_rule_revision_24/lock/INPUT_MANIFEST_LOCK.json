@@ -1,0 +1,11 @@
+{
+  "campaign_id": "MAL-CROSSMODEL-01",
+  "canonical_manifest_source": "/workspace/mal/runs/MAL-CROSSMODEL-01/e_rule_revision_24/inputs/e_rule_revision_24.jsonl",
+  "config_file": "/workspace/mal/runs/MAL-CROSSMODEL-01/qwen_32b/e_rule_revision_24/run.yaml",
+  "generated_at_utc": "2026-05-04T03:57:12.399554+00:00",
+  "manifest_alias": "e_rule_revision_24",
+  "materialization_status": "READY",
+  "model_alias": "qwen_32b",
+  "sha256": "d188a79388bfd89a6370d05aeb9a5d1e29549b11ed0daf6a6380f87ed7270e7e",
+  "staged_manifest_copy": "/workspace/mal/runs/MAL-CROSSMODEL-01/qwen_32b/e_rule_revision_24/inputs/e_rule_revision_24.jsonl"
+}

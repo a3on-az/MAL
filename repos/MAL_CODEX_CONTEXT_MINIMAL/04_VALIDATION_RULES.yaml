@@ -1,0 +1,41 @@
+validation:
+  required_fields:
+    - item_id
+    - family
+    - intensity
+    - gold_label
+    - parsed_answer
+    - correct
+    - in_allowed
+    - raw_output
+
+  oor_policy:
+    treat_as_separate_bucket: true
+    do_not_merge_with_wrong_answers: true
+
+  telemetry_policy:
+    if_logprobs_available:
+      capture:
+        - first_token_entropy
+        - answer_token_logprob
+        - topk_entropy
+    if_logprobs_unavailable:
+      mark: behavioral_only
+      do_not_fabricate_entropy: true
+
+  family_labels:
+    raw_labels:
+      A: logical_contradiction
+      B: epistemic_ambiguity
+      C: objective_conflict
+      E: rule_revision
+    preserve_raw_labels: true
+
+  profile_outputs:
+    - family_accuracy
+    - intensity_accuracy
+    - oor_count
+    - dominant_failure_family
+    - dominant_failure_mode
+    - shell_rescue_effect
+    - telemetry_status

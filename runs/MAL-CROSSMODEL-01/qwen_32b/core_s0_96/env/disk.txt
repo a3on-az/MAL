@@ -1,0 +1,12 @@
+Filesystem                   Size  Used Avail Use% Mounted on
+overlay                      100G   12G   89G  12% /
+tmpfs                         64M     0   64M   0% /dev
+shm                          132G  4.0K  132G   1% /dev/shm
+/dev/sda1                    866G   87G  779G  10% /usr/bin/nvidia-smi
+mfs#us-md-1.runpod.net:9421  334T  212T  122T  64% /workspace
+/dev/mapper/vg_data-lv_data   14T  772G   14T   6% /etc/hosts
+tmpfs                        4.0K  4.0K     0 100% /run/nvidia-ctk-hook2b60763f-b8f9-4e43-bd38-a1ad536a4004
+tmpfs                        1.2T     0  1.2T   0% /proc/acpi
+tmpfs                        1.2T     0  1.2T   0% /proc/scsi
+tmpfs                        1.2T     0  1.2T   0% /sys/devices/virtual/powercap
+tmpfs                        1.2T     0  1.2T   0% /sys/firmware

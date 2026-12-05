@@ -1,0 +1,8 @@
+{
+  "campaign_id": "MAL-CROSSMODEL-01",
+  "canonical_source": "/workspace/mal/repos/MAL_CODEX_CONTEXT_MINIMAL/manifests/s2_rescue_targeted_48.jsonl",
+  "manifest_alias": "s2_rescue_targeted_48",
+  "sha256": "7932cb59b8a839424a549efcc942f30a4e0fd66043f35f9edaeeb5d3559b1cd7",
+  "staged_at_utc": "2026-05-04T03:57:12.338794+00:00",
+  "staged_copy": "/workspace/mal/runs/MAL-CROSSMODEL-01/s2_rescue_targeted_48/inputs/s2_rescue_targeted_48.jsonl"
+}

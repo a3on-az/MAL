@@ -1,0 +1,11 @@
+{
+  "campaign_id": "MAL-CROSSMODEL-01",
+  "canonical_manifest_source": "/workspace/mal/runs/MAL-CROSSMODEL-01/b_epistemic_ambiguity_48/inputs/b_epistemic_ambiguity_48.jsonl",
+  "config_file": "/workspace/mal/runs/MAL-CROSSMODEL-01/llama_405b_fp8/b_epistemic_ambiguity_48/run.blocked.yaml",
+  "generated_at_utc": "2026-05-04T03:57:12.705361+00:00",
+  "manifest_alias": "b_epistemic_ambiguity_48",
+  "materialization_status": "BLOCKED_PENDING_MODEL_ID_POLICY",
+  "model_alias": "llama_405b_fp8",
+  "sha256": "26cdcdfd8cd8884df8643711a2126afbaa62fec9a11d2ff8691152142bef21aa",
+  "staged_manifest_copy": "/workspace/mal/runs/MAL-CROSSMODEL-01/llama_405b_fp8/b_epistemic_ambiguity_48/inputs/b_epistemic_ambiguity_48.jsonl"
+}

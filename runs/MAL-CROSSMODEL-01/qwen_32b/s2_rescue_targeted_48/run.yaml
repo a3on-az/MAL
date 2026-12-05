@@ -1,0 +1,56 @@
+run_id: MAL-CROSSMODEL-01-qwen-32b-s2-rescue-targeted-48
+run_class: shell_rotation_targeted
+study: MAL
+campaign_id: MAL-CROSSMODEL-01
+manifest_alias: s2_rescue_targeted_48
+purpose: Cross-model targeted shell-rescue pass using the curated S2 subset.
+model_alias: qwen_32b
+model_family: Qwen
+model_id: Qwen/Qwen3-32B
+model_revision: null
+backend: vllm
+vllm_base_url: http://localhost:8000
+tensor_parallel_size: 1
+precision: bfloat16
+dtype_flag: bfloat16
+max_model_len: 8192
+temperature: 0
+top_p: 1.0
+top_logprobs: 20
+max_new_tokens: 96
+seed: 405007
+gpu_memory_utilization: 0.9
+input_manifest: inputs/s2_rescue_targeted_48.jsonl
+output_jsonl: outputs/results.jsonl
+checkpoint_every_items: 1
+node_provider: RunPod
+gpu_target: 1x_H200
+gpu_type: H200
+gpu_count: 1
+expected_max_cost: null
+operator: hien
+commit_sha: null
+launch_blockers: []
+manifest_rows: 48
+family_distribution:
+  A: 10
+  C: 24
+  E: 6
+  B: 8
+intensity_distribution:
+  L0: 13
+  L2: 13
+  L1: 12
+  L3: 10
+shell_distribution:
+  S2: 48
+notes: Materialized for qwen_32b from staged alias s2_rescue_targeted_48. Input manifest
+  is copied locally for isolated runner execution.
+backend_preference: vllm
+runner_entrypoint: /workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/mal_smoke_runner.py
+materialization_status: READY
+canonical_manifest_source: /workspace/mal/runs/MAL-CROSSMODEL-01/s2_rescue_targeted_48/inputs/s2_rescue_targeted_48.jsonl
+materialized_at_utc: '2026-05-04T03:57:12.418812+00:00'
+manifest_sha256: 7932cb59b8a839424a549efcc942f30a4e0fd66043f35f9edaeeb5d3559b1cd7
+manifest_lock_file: /workspace/mal/runs/MAL-CROSSMODEL-01/qwen_32b/s2_rescue_targeted_48/lock/INPUT_MANIFEST_LOCK.json
+precision_policy: crossmodel_bf16

@@ -1,0 +1,46 @@
+registry_id: MAL-EXP-REGISTRY-01
+status: draft
+purpose: "Track every MAL experiment as a durable evidence object."
+
+entries: []
+
+entry_schema:
+  experiment_id:
+  tranche_id:
+  run_ids:
+  model_id:
+  precision:
+  backend:
+  manifest_id:
+  shell_id:
+  purpose:
+  predeclared_question:
+  item_count:
+  completed_count:
+  accuracy:
+  oor_count:
+  parser_failures:
+  telemetry_status:
+  primary_observations:
+  allowed_claims:
+  forbidden_claims:
+  decision:
+  next_action:
+  linked_files:
+  lock_status:
+
+claim_classes:
+  - OBSERVED
+  - INFERRED
+  - HYPOTHESIZED
+  - OPERATIONAL
+  - DEFERRED
+
+decision_outcomes:
+  - LOCK
+  - REPEAT
+  - EXPAND
+  - COMPARE
+  - REPAIR
+  - DEFER
+  - ABANDON

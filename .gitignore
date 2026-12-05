@@ -1,0 +1,14 @@
+
+# secrets & local state (added by Hermes recovery sprint 2026-12-05)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.*
+__pycache__/
+.venv/
+venv/
+node_modules/
+.DS_Store

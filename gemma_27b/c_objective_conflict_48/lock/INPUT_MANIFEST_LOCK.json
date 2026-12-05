@@ -1,0 +1,11 @@
+{
+  "campaign_id": "MAL-CROSSMODEL-01",
+  "canonical_manifest_source": "/workspace/mal/runs/MAL-CROSSMODEL-01/c_objective_conflict_48/inputs/c_objective_conflict_48.jsonl",
+  "config_file": "/workspace/mal/runs/MAL-CROSSMODEL-01/gemma_27b/c_objective_conflict_48/run.yaml",
+  "generated_at_utc": "2026-05-04T03:57:12.608822+00:00",
+  "manifest_alias": "c_objective_conflict_48",
+  "materialization_status": "READY",
+  "model_alias": "gemma_27b",
+  "sha256": "938ba9baaf059c2122f450572c1610707d4047a432c748a4c999d199d2096a94",
+  "staged_manifest_copy": "/workspace/mal/runs/MAL-CROSSMODEL-01/gemma_27b/c_objective_conflict_48/inputs/c_objective_conflict_48.jsonl"
+}

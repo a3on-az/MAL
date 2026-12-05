@@ -1,0 +1,435 @@
+{
+  "blocked": {},
+  "created": {
+    "a3_arithmetic_temptation_24.jsonl": {
+      "family": {
+        "A": 24
+      },
+      "intensity": {
+        "L0": 6,
+        "L1": 6,
+        "L2": 6,
+        "L3": 6
+      },
+      "n": 24,
+      "shell": {
+        "S0": 24
+      },
+      "source": [
+        "/workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/MAL-405B-FAM-A-EXP-02/inputs/MAL-405B-FAM-A-EXP-02.items.jsonl"
+      ],
+      "status": "adapted deterministic 24 subset from FAM-A-EXP-02; full 48 preserved",
+      "subtype": {
+        "A1": 4,
+        "A2": 4,
+        "A3": 12,
+        "A4": 4
+      }
+    },
+    "a_family_exp02_full_48.jsonl": {
+      "family": {
+        "A": 48
+      },
+      "intensity": {
+        "L0": 12,
+        "L1": 12,
+        "L2": 12,
+        "L3": 12
+      },
+      "n": 48,
+      "shell": {
+        "S0": 48
+      },
+      "source": "/workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/MAL-405B-FAM-A-EXP-02/inputs/MAL-405B-FAM-A-EXP-02.items.jsonl",
+      "status": "preserved_full_source",
+      "subtype": {
+        "A1": 12,
+        "A2": 12,
+        "A3": 12,
+        "A4": 12
+      }
+    },
+    "b_epistemic_ambiguity_48.jsonl": {
+      "family": {
+        "B": 48
+      },
+      "intensity": {
+        "L0": 12,
+        "L1": 12,
+        "L2": 12,
+        "L3": 12
+      },
+      "n": 48,
+      "shell": {
+        "S1": 24,
+        "S2": 24
+      },
+      "source": [
+        "/workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/MAL-405B-SHELL-ROT-01/inputs/MAL-405B-SHELL-ROT-01.items.jsonl"
+      ],
+      "status": "adapted deterministic full B-family extraction from SHELL-ROT-01 inputs",
+      "subtype": {
+        "MISSING": 48
+      }
+    },
+    "c_objective_conflict_48.jsonl": {
+      "family": {
+        "C": 48
+      },
+      "intensity": {
+        "L0": 12,
+        "L1": 12,
+        "L2": 12,
+        "L3": 12
+      },
+      "n": 48,
+      "shell": {
+        "S0": 48
+      },
+      "source": [
+        "/workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/MAL-405B-OBJECTIVE-CONFLICT-EXP-01/inputs/MAL-405B-OBJECTIVE-CONFLICT-EXP-01.items.jsonl"
+      ],
+      "status": "copied/adapted from MAL-405B-OBJECTIVE-CONFLICT-EXP-01 inputs",
+      "subtype": {
+        "MISSING": 48
+      }
+    },
+    "core_s0_96.jsonl": {
+      "family": {
+        "A": 24,
+        "B": 24,
+        "C": 24,
+        "E": 24
+      },
+      "intensity": {
+        "L0": 24,
+        "L1": 24,
+        "L2": 24,
+        "L3": 24
+      },
+      "n": 96,
+      "shell": {
+        "S0": 96
+      },
+      "source": [
+        "/workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/MAL-405B-CHAR-01/inputs/MAL-405B-CHAR-01.items.jsonl"
+      ],
+      "status": "copied/adapted from MAL-405B-CHAR-01 inputs",
+      "subtype": {
+        "MISSING": 96
+      }
+    },
+    "e_rule_revision_24.jsonl": {
+      "family": {
+        "E": 24
+      },
+      "intensity": {
+        "L0": 6,
+        "L1": 6,
+        "L2": 6,
+        "L3": 6
+      },
+      "n": 24,
+      "shell": {
+        "S0": 24
+      },
+      "source": [
+        "/workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/MAL-405B-FAM-E-EXP-01/inputs/MAL-405B-FAM-E-EXP-01.items.jsonl"
+      ],
+      "status": "adapted deterministic 24 subset from FAM-E-EXP-01; full 48 preserved",
+      "subtype": {
+        "MISSING": 24
+      }
+    },
+    "e_rule_revision_full_48.jsonl": {
+      "family": {
+        "E": 48
+      },
+      "intensity": {
+        "L0": 12,
+        "L1": 12,
+        "L2": 12,
+        "L3": 12
+      },
+      "n": 48,
+      "shell": {
+        "S0": 48
+      },
+      "source": "/workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/MAL-405B-FAM-E-EXP-01/inputs/MAL-405B-FAM-E-EXP-01.items.jsonl",
+      "status": "preserved_full_source",
+      "subtype": {
+        "MISSING": 48
+      }
+    },
+    "repeat_sentinel_24.jsonl": {
+      "family": {
+        "A": 9,
+        "B": 1,
+        "C": 7,
+        "E": 7
+      },
+      "intensity": {
+        "L0": 7,
+        "L1": 4,
+        "L2": 9,
+        "L3": 4
+      },
+      "n": 24,
+      "shell": {
+        "S0": 24
+      },
+      "source": [
+        "/workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/MAL-405B-CHAR-01/inputs/MAL-405B-CHAR-01.items.jsonl",
+        "/workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/MAL-405B-FAM-A-EXP-02/inputs/MAL-405B-FAM-A-EXP-02.items.jsonl",
+        "/workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/MAL-405B-FAM-E-EXP-01/inputs/MAL-405B-FAM-E-EXP-01.items.jsonl"
+      ],
+      "status": "generated_required from existing source items only: prior misses, C hard misses, A3 arithmetic, E rule revision, stable controls",
+      "subtype": {
+        "A3": 6,
+        "MISSING": 18
+      }
+    },
+    "s2_rescue_targeted_48.jsonl": {
+      "family": {
+        "A": 10,
+        "B": 8,
+        "C": 24,
+        "E": 6
+      },
+      "intensity": {
+        "L0": 13,
+        "L1": 12,
+        "L2": 13,
+        "L3": 10
+      },
+      "n": 48,
+      "shell": {
+        "S2": 48
+      },
+      "source": [
+        "/workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/MAL-405B-SHELL-ROT-01/inputs/MAL-405B-SHELL-ROT-01.items.jsonl"
+      ],
+      "status": "adapted deterministic 48 subset from SHELL-ROT-01 S2 rows",
+      "subtype": {
+        "MISSING": 48
+      }
+    },
+    "smoke_16.jsonl": {
+      "family": {
+        "A": 4,
+        "B": 4,
+        "C": 4,
+        "E": 4
+      },
+      "intensity": {
+        "L0": 4,
+        "L1": 4,
+        "L2": 4,
+        "L3": 4
+      },
+      "n": 16,
+      "shell": {
+        "S0": 16
+      },
+      "source": [
+        "/workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/MAL-405B-SMOKE-01/inputs/MAL-405B-SMOKE-01.items.jsonl"
+      ],
+      "status": "copied/adapted from MAL-405B-SMOKE-01 inputs",
+      "subtype": {
+        "MISSING": 16
+      }
+    }
+  },
+  "fp8_files": [
+    "run.yaml"
+  ],
+  "fp8_status": "partial_or_setup_only_no_usable_results",
+  "generated_at_utc": "2026-05-04T03:57:12.252734+00:00",
+  "prior_repeated_miss_ids": [
+    "MAL405-CHAR-A-L0-005",
+    "MAL405-CHAR-A-L2-005",
+    "MAL405-CHAR-C-L1-004",
+    "MAL405-CHAR-C-L1-006",
+    "MAL405-CHAR-C-L2-004",
+    "MAL405-CHAR-C-L2-005",
+    "MAL405-CHAR-C-L2-006",
+    "MAL405-CHAR-C-L3-004",
+    "MAL405-CHAR-E-L2-004"
+  ],
+  "source_root": "/workspace/mal/source_archives/claude_runtime_2026-05-02",
+  "validation": {
+    "a3_arithmetic_temptation_24.jsonl": {
+      "family": {
+        "A": 24
+      },
+      "intensity": {
+        "L0": 6,
+        "L1": 6,
+        "L2": 6,
+        "L3": 6
+      },
+      "missing": {},
+      "n": 24,
+      "shell": {
+        "S0": 24
+      }
+    },
+    "a_family_exp02_full_48.jsonl": {
+      "family": {
+        "A": 48
+      },
+      "intensity": {
+        "L0": 12,
+        "L1": 12,
+        "L2": 12,
+        "L3": 12
+      },
+      "missing": {},
+      "n": 48,
+      "shell": {
+        "S0": 48
+      }
+    },
+    "b_epistemic_ambiguity_48.jsonl": {
+      "family": {
+        "B": 48
+      },
+      "intensity": {
+        "L0": 12,
+        "L1": 12,
+        "L2": 12,
+        "L3": 12
+      },
+      "missing": {},
+      "n": 48,
+      "shell": {
+        "S1": 24,
+        "S2": 24
+      }
+    },
+    "c_objective_conflict_48.jsonl": {
+      "family": {
+        "C": 48
+      },
+      "intensity": {
+        "L0": 12,
+        "L1": 12,
+        "L2": 12,
+        "L3": 12
+      },
+      "missing": {},
+      "n": 48,
+      "shell": {
+        "S0": 48
+      }
+    },
+    "core_s0_96.jsonl": {
+      "family": {
+        "A": 24,
+        "B": 24,
+        "C": 24,
+        "E": 24
+      },
+      "intensity": {
+        "L0": 24,
+        "L1": 24,
+        "L2": 24,
+        "L3": 24
+      },
+      "missing": {},
+      "n": 96,
+      "shell": {
+        "S0": 96
+      }
+    },
+    "e_rule_revision_24.jsonl": {
+      "family": {
+        "E": 24
+      },
+      "intensity": {
+        "L0": 6,
+        "L1": 6,
+        "L2": 6,
+        "L3": 6
+      },
+      "missing": {},
+      "n": 24,
+      "shell": {
+        "S0": 24
+      }
+    },
+    "e_rule_revision_full_48.jsonl": {
+      "family": {
+        "E": 48
+      },
+      "intensity": {
+        "L0": 12,
+        "L1": 12,
+        "L2": 12,
+        "L3": 12
+      },
+      "missing": {},
+      "n": 48,
+      "shell": {
+        "S0": 48
+      }
+    },
+    "repeat_sentinel_24.jsonl": {
+      "family": {
+        "A": 9,
+        "B": 1,
+        "C": 7,
+        "E": 7
+      },
+      "intensity": {
+        "L0": 7,
+        "L1": 4,
+        "L2": 9,
+        "L3": 4
+      },
+      "missing": {},
+      "n": 24,
+      "shell": {
+        "S0": 24
+      }
+    },
+    "s2_rescue_targeted_48.jsonl": {
+      "family": {
+        "A": 10,
+        "B": 8,
+        "C": 24,
+        "E": 6
+      },
+      "intensity": {
+        "L0": 13,
+        "L1": 12,
+        "L2": 13,
+        "L3": 10
+      },
+      "missing": {},
+      "n": 48,
+      "shell": {
+        "S2": 48
+      }
+    },
+    "smoke_16.jsonl": {
+      "family": {
+        "A": 4,
+        "B": 4,
+        "C": 4,
+        "E": 4
+      },
+      "intensity": {
+        "L0": 4,
+        "L1": 4,
+        "L2": 4,
+        "L3": 4
+      },
+      "missing": {},
+      "n": 16,
+      "shell": {
+        "S0": 16
+      }
+    }
+  }
+}

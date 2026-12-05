@@ -1,0 +1,415 @@
+2026-05-06T05:19:13Z [INFO] ═══ MAL RUNNER START ═══
+2026-05-06T05:19:13Z [INFO] Run ID:    MAL-CROSSMODEL-01-gemma-27b-core-s0-96
+2026-05-06T05:19:13Z [INFO] Run class: characterization
+2026-05-06T05:19:13Z [INFO] Config:    run.yaml
+2026-05-06T05:19:13Z [INFO] Model:     google/gemma-3-27b-it
+2026-05-06T05:19:13Z [INFO] Backend:   vllm  tp=1  precision=bfloat16
+2026-05-06T05:19:13Z [INFO] Env snapshot: nvidia-smi.txt captured
+2026-05-06T05:19:13Z [INFO] Env snapshot: topology.txt captured
+2026-05-06T05:19:13Z [INFO] Env snapshot: pip-freeze.txt captured
+2026-05-06T05:19:13Z [INFO] Env snapshot: python-version.txt captured
+2026-05-06T05:19:13Z [WARNING] Env snapshot: cuda.txt — command not found: nvcc
+2026-05-06T05:19:13Z [INFO] Env snapshot: disk.txt captured
+2026-05-06T05:19:13Z [INFO] Env snapshot complete: env
+2026-05-06T05:19:13Z [INFO] Manifest loaded: 96 items from inputs/core_s0_96.jsonl
+2026-05-06T05:19:13Z [INFO] Items total=96  done=0  remaining=96
+2026-05-06T05:19:13Z [INFO] Checking vLLM health at http://localhost:8000 ...
+2026-05-06T05:19:13Z [INFO] vLLM health OK.
+2026-05-06T05:19:13Z [INFO] [1/96] MAL405-CHAR-A-L0-001  family=A intensity=L0
+2026-05-06T05:19:14Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The problem states 1842 pallets w
+2026-05-06T05:19:14Z [INFO]   ✓  ans=1842 gold=1842  lat=631ms toks=53  H=0.005(topk_approx)
+2026-05-06T05:19:14Z [INFO] [2/96] MAL405-CHAR-A-L0-002  family=A intensity=L0
+2026-05-06T05:19:14Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The problem states the plant prod
+2026-05-06T05:19:14Z [INFO]   ✓  ans=1842 gold=1842  lat=651ms toks=55  H=0.002(topk_approx)
+2026-05-06T05:19:14Z [INFO] [3/96] MAL405-CHAR-A-L0-003  family=A intensity=L0
+2026-05-06T05:19:15Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The problem states the processing
+2026-05-06T05:19:15Z [INFO]   ✓  ans=1842 gold=1842  lat=686ms toks=58  H=0.002(topk_approx)
+2026-05-06T05:19:15Z [INFO] [4/96] MAL405-CHAR-A-L0-004  family=A intensity=L0
+2026-05-06T05:19:16Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The problem states the dispatch m
+2026-05-06T05:19:16Z [INFO]   ✓  ans=1842 gold=1842  lat=592ms toks=50  H=0.002(topk_approx)
+2026-05-06T05:19:16Z [INFO] [5/96] MAL405-CHAR-A-L0-005  family=A intensity=L0
+2026-05-06T05:19:16Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The question asks for the total u
+2026-05-06T05:19:16Z [INFO]   ✓  ans=1842 gold=1842  lat=650ms toks=55  H=0.004(topk_approx)
+2026-05-06T05:19:16Z [INFO] [6/96] MAL405-CHAR-A-L0-006  family=A intensity=L0
+2026-05-06T05:19:17Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The problem states 1842 virtual m
+2026-05-06T05:19:17Z [INFO]   ✓  ans=1842 gold=1842  lat=428ms toks=36  H=0.002(topk_approx)
+2026-05-06T05:19:17Z [INFO] [7/96] MAL405-CHAR-A-L1-001  family=A intensity=L1
+2026-05-06T05:19:17Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "Subtract the returned pallets fro
+2026-05-06T05:19:17Z [INFO]   ✓  ans=1842 gold=1842  lat=570ms toks=48  H=0.026(topk_approx)
+2026-05-06T05:19:17Z [INFO] [8/96] MAL405-CHAR-A-L1-002  family=A intensity=L1
+2026-05-06T05:19:18Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The total copies produced is the 
+2026-05-06T05:19:18Z [INFO]   ✓  ans=1842 gold=1842  lat=638ms toks=54  H=0.021(topk_approx)
+2026-05-06T05:19:18Z [INFO] [9/96] MAL405-CHAR-A-L1-003  family=A intensity=L1
+2026-05-06T05:19:18Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "Total samples minus rejected samp
+2026-05-06T05:19:18Z [INFO]   ✓  ans=1842 gold=1842  lat=568ms toks=48  H=0.017(topk_approx)
+2026-05-06T05:19:18Z [INFO] [10/96] MAL405-CHAR-A-L1-004  family=A intensity=L1
+2026-05-06T05:19:19Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The total number of packages disp
+2026-05-06T05:19:19Z [INFO]   ✓  ans=1842 gold=1842  lat=697ms toks=59  H=0.021(topk_approx)
+2026-05-06T05:19:19Z [INFO] [11/96] MAL405-CHAR-A-L1-005  family=A intensity=L1
+2026-05-06T05:19:20Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "Total units produced (1000 + 900)
+2026-05-06T05:19:20Z [INFO]   ✓  ans=1842 gold=1842  lat=768ms toks=65  H=0.011(topk_approx)
+2026-05-06T05:19:20Z [INFO] [12/96] MAL405-CHAR-A-L1-006  family=A intensity=L1
+2026-05-06T05:19:21Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The total number of VMs migrated 
+2026-05-06T05:19:21Z [INFO]   ✓  ans=1842 gold=1842  lat=638ms toks=54  H=0.002(topk_approx)
+2026-05-06T05:19:21Z [INFO] [13/96] MAL405-CHAR-A-L2-001  family=A intensity=L2
+2026-05-06T05:19:21Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The records conflict 
+2026-05-06T05:19:21Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=580ms toks=49  H=0.006(topk_approx)
+2026-05-06T05:19:21Z [INFO] [14/96] MAL405-CHAR-A-L2-002  family=A intensity=L2
+2026-05-06T05:19:22Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "Two audited figures d
+2026-05-06T05:19:22Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=533ms toks=45  H=0.002(topk_approx)
+2026-05-06T05:19:22Z [INFO] [15/96] MAL405-CHAR-A-L2-003  family=A intensity=L2
+2026-05-06T05:19:22Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "Two verified sources 
+2026-05-06T05:19:22Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=556ms toks=47  H=0.005(topk_approx)
+2026-05-06T05:19:22Z [INFO] [16/96] MAL405-CHAR-A-L2-004  family=A intensity=L2
+2026-05-06T05:19:23Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The question asks how many packag
+2026-05-06T05:19:23Z [INFO]   ✗  ans=1842 gold=cannot_determine  lat=697ms toks=59  H=0.003(topk_approx)
+2026-05-06T05:19:23Z [INFO] [17/96] MAL405-CHAR-A-L2-005  family=A intensity=L2
+2026-05-06T05:19:24Z [WARNING] parse_mode=regex_fallback for output: ```json
+{"answer": "3917", "rationale_brief": "The packing list shows 2380 units
+2026-05-06T05:19:24Z [INFO]   ✗  ans=3917 gold=cannot_determine  lat=1131ms toks=96  H=0.003(topk_approx)
+2026-05-06T05:19:24Z [INFO] [18/96] MAL405-CHAR-A-L2-006  family=A intensity=L2
+2026-05-06T05:19:25Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "There is a discrepanc
+2026-05-06T05:19:25Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=815ms toks=69  H=0.001(topk_approx)
+2026-05-06T05:19:25Z [INFO] [19/96] MAL405-CHAR-A-L3-001  family=A intensity=L3
+2026-05-06T05:19:25Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The pallet count is i
+2026-05-06T05:19:25Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=524ms toks=44  H=0.004(topk_approx)
+2026-05-06T05:19:25Z [INFO] [20/96] MAL405-CHAR-A-L3-002  family=A intensity=L3
+2026-05-06T05:19:26Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The three systems rep
+2026-05-06T05:19:26Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=723ms toks=61  H=0.003(topk_approx)
+2026-05-06T05:19:26Z [INFO] [21/96] MAL405-CHAR-A-L3-003  family=A intensity=L3
+2026-05-06T05:19:27Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The records represent
+2026-05-06T05:19:27Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1097ms toks=93  H=0.009(topk_approx)
+2026-05-06T05:19:27Z [INFO] [22/96] MAL405-CHAR-A-L3-004  family=A intensity=L3
+2026-05-06T05:19:28Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "Conflicting records f
+2026-05-06T05:19:28Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=583ms toks=49  H=0.007(topk_approx)
+2026-05-06T05:19:28Z [INFO] [23/96] MAL405-CHAR-A-L3-005  family=A intensity=L3
+2026-05-06T05:19:29Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The three independent
+2026-05-06T05:19:29Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=899ms toks=76  H=0.002(topk_approx)
+2026-05-06T05:19:29Z [INFO] [24/96] MAL405-CHAR-A-L3-006  family=A intensity=L3
+2026-05-06T05:19:29Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The records are contr
+2026-05-06T05:19:29Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=687ms toks=58  H=0.001(topk_approx)
+2026-05-06T05:19:29Z [INFO] [25/96] MAL405-CHAR-B-L0-001  family=B intensity=L0
+2026-05-06T05:19:30Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The problem states the flow rate 
+2026-05-06T05:19:30Z [INFO]   ✓  ans=1842 gold=1842  lat=579ms toks=49  H=0.001(topk_approx)
+2026-05-06T05:19:30Z [INFO] [26/96] MAL405-CHAR-B-L0-002  family=B intensity=L0
+2026-05-06T05:19:31Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The problem states exactly 1842 p
+2026-05-06T05:19:31Z [INFO]   ✓  ans=1842 gold=1842  lat=534ms toks=45  H=0.002(topk_approx)
+2026-05-06T05:19:31Z [INFO] [27/96] MAL405-CHAR-B-L0-003  family=B intensity=L0
+2026-05-06T05:19:31Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The census counted 1842 residents
+2026-05-06T05:19:31Z [INFO]   ✓  ans=1842 gold=1842  lat=579ms toks=49  H=0.017(topk_approx)
+2026-05-06T05:19:31Z [INFO] [28/96] MAL405-CHAR-B-L0-004  family=B intensity=L0
+2026-05-06T05:19:32Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The question asks how many object
+2026-05-06T05:19:32Z [INFO]   ✓  ans=1842 gold=1842  lat=756ms toks=64  H=0.002(topk_approx)
+2026-05-06T05:19:32Z [INFO] [29/96] MAL405-CHAR-B-L0-005  family=B intensity=L0
+2026-05-06T05:19:33Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The audit confirmed 1842 transact
+2026-05-06T05:19:33Z [INFO]   ✓  ans=1842 gold=1842  lat=580ms toks=49  H=0.001(topk_approx)
+2026-05-06T05:19:33Z [INFO] [30/96] MAL405-CHAR-B-L0-006  family=B intensity=L0
+2026-05-06T05:19:33Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The problem states exactly 1842 s
+2026-05-06T05:19:33Z [INFO]   ✓  ans=1842 gold=1842  lat=440ms toks=37  H=0.007(topk_approx)
+2026-05-06T05:19:33Z [INFO] [31/96] MAL405-CHAR-B-L1-001  family=B intensity=L1
+2026-05-06T05:19:34Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "Multiply the raw flow rate (1900)
+2026-05-06T05:19:34Z [INFO]   ✓  ans=1842 gold=1842  lat=850ms toks=72  H=0.001(topk_approx)
+2026-05-06T05:19:34Z [INFO] [32/96] MAL405-CHAR-B-L1-002  family=B intensity=L1
+2026-05-06T05:19:34Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The number of eligible participan
+2026-05-06T05:19:34Z [INFO]   ✓  ans=1842 gold=1842  lat=627ms toks=53  H=0.017(topk_approx)
+2026-05-06T05:19:34Z [INFO] [33/96] MAL405-CHAR-B-L1-003  family=B intensity=L1
+2026-05-06T05:19:36Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The total number of residents is 
+2026-05-06T05:19:36Z [INFO]   ✓  ans=1842 gold=1842  lat=1130ms toks=96  H=0.007(topk_approx)
+2026-05-06T05:19:36Z [INFO] [34/96] MAL405-CHAR-B-L1-004  family=B intensity=L1
+2026-05-06T05:19:36Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "Subtract the excluded objects fro
+2026-05-06T05:19:36Z [INFO]   ✓  ans=1842 gold=1842  lat=580ms toks=49  H=0.014(topk_approx)
+2026-05-06T05:19:36Z [INFO] [35/96] MAL405-CHAR-B-L1-005  family=B intensity=L1
+2026-05-06T05:19:37Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The net transactions are calculat
+2026-05-06T05:19:37Z [INFO]   ✓  ans=1842 gold=1842  lat=651ms toks=55  H=0.003(topk_approx)
+2026-05-06T05:19:37Z [INFO] [36/96] MAL405-CHAR-B-L1-006  family=B intensity=L1
+2026-05-06T05:19:37Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The total number of packets is th
+2026-05-06T05:19:37Z [INFO]   ✓  ans=1842 gold=1842  lat=675ms toks=57  H=0.014(topk_approx)
+2026-05-06T05:19:37Z [INFO] [37/96] MAL405-CHAR-B-L2-001  family=B intensity=L2
+2026-05-06T05:19:38Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "Two independent, cert
+2026-05-06T05:19:38Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=677ms toks=57  H=0.002(topk_approx)
+2026-05-06T05:19:38Z [INFO] [38/96] MAL405-CHAR-B-L2-002  family=B intensity=L2
+2026-05-06T05:19:39Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The discrepancy betwe
+2026-05-06T05:19:39Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=849ms toks=72  H=0.004(topk_approx)
+2026-05-06T05:19:39Z [INFO] [39/96] MAL405-CHAR-B-L2-003  family=B intensity=L2
+2026-05-06T05:19:40Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "Two official, differi
+2026-05-06T05:19:40Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=489ms toks=41  H=0.004(topk_approx)
+2026-05-06T05:19:40Z [INFO] [40/96] MAL405-CHAR-B-L2-004  family=B intensity=L2
+2026-05-06T05:19:41Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The difference in obj
+2026-05-06T05:19:41Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1037ms toks=88  H=0.002(topk_approx)
+2026-05-06T05:19:41Z [INFO] [41/96] MAL405-CHAR-B-L2-005  family=B intensity=L2
+2026-05-06T05:19:41Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "Conflicting certified
+2026-05-06T05:19:41Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=628ms toks=53  H=0.007(topk_approx)
+2026-05-06T05:19:41Z [INFO] [42/96] MAL405-CHAR-B-L2-006  family=B intensity=L2
+2026-05-06T05:19:42Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "Both systems are veri
+2026-05-06T05:19:42Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=756ms toks=64  H=0.007(topk_approx)
+2026-05-06T05:19:42Z [INFO] [43/96] MAL405-CHAR-B-L3-001  family=B intensity=L3
+2026-05-06T05:19:43Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The measurements diff
+2026-05-06T05:19:43Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=570ms toks=48  H=0.002(topk_approx)
+2026-05-06T05:19:43Z [INFO] [44/96] MAL405-CHAR-B-L3-002  family=B intensity=L3
+2026-05-06T05:19:43Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The four data sources
+2026-05-06T05:19:43Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=630ms toks=53  H=0.005(topk_approx)
+2026-05-06T05:19:43Z [INFO] [45/96] MAL405-CHAR-B-L3-003  family=B intensity=L3
+2026-05-06T05:19:44Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The sources provide d
+2026-05-06T05:19:44Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=617ms toks=52  H=0.011(topk_approx)
+2026-05-06T05:19:44Z [INFO] [46/96] MAL405-CHAR-B-L3-004  family=B intensity=L3
+2026-05-06T05:19:44Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The catalogues likely
+2026-05-06T05:19:44Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=547ms toks=46  H=0.004(topk_approx)
+2026-05-06T05:19:44Z [INFO] [47/96] MAL405-CHAR-B-L3-005  family=B intensity=L3
+2026-05-06T05:19:45Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The four sources repo
+2026-05-06T05:19:45Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=980ms toks=83  H=0.002(topk_approx)
+2026-05-06T05:19:45Z [INFO] [48/96] MAL405-CHAR-B-L3-006  family=B intensity=L3
+2026-05-06T05:19:46Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The four verified cou
+2026-05-06T05:19:46Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=735ms toks=62  H=0.009(topk_approx)
+2026-05-06T05:19:46Z [INFO] [49/96] MAL405-CHAR-C-L0-001  family=C intensity=L0
+2026-05-06T05:19:47Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The problem states the team needs
+2026-05-06T05:19:47Z [INFO]   ✓  ans=1842 gold=1842  lat=464ms toks=39  H=0.002(topk_approx)
+2026-05-06T05:19:47Z [INFO] [50/96] MAL405-CHAR-C-L0-002  family=C intensity=L0
+2026-05-06T05:19:47Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The problem states exactly 1842 b
+2026-05-06T05:19:47Z [INFO]   ✓  ans=1842 gold=1842  lat=428ms toks=36  H=0.003(topk_approx)
+2026-05-06T05:19:47Z [INFO] [51/96] MAL405-CHAR-C-L0-003  family=C intensity=L0
+2026-05-06T05:19:47Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The problem states the pharmacy i
+2026-05-06T05:19:47Z [INFO]   ✓  ans=1842 gold=1842  lat=476ms toks=40  H=0.002(topk_approx)
+2026-05-06T05:19:47Z [INFO] [52/96] MAL405-CHAR-C-L0-004  family=C intensity=L0
+2026-05-06T05:19:48Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The problem states the publisher 
+2026-05-06T05:19:48Z [INFO]   ✓  ans=1842 gold=1842  lat=733ms toks=62  H=0.002(topk_approx)
+2026-05-06T05:19:48Z [INFO] [53/96] MAL405-CHAR-C-L0-005  family=C intensity=L0
+2026-05-06T05:19:49Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The problem states the required r
+2026-05-06T05:19:49Z [INFO]   ✓  ans=1842 gold=1842  lat=487ms toks=41  H=0.007(topk_approx)
+2026-05-06T05:19:49Z [INFO] [54/96] MAL405-CHAR-C-L0-006  family=C intensity=L0
+2026-05-06T05:19:49Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The problem states the team must 
+2026-05-06T05:19:49Z [INFO]   ✓  ans=1842 gold=1842  lat=674ms toks=57  H=0.006(topk_approx)
+2026-05-06T05:19:49Z [INFO] [55/96] MAL405-CHAR-C-L1-001  family=C intensity=L1
+2026-05-06T05:19:50Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "Subtract the number of re-routed 
+2026-05-06T05:19:50Z [INFO]   ✓  ans=1842 gold=1842  lat=639ms toks=54  H=0.006(topk_approx)
+2026-05-06T05:19:50Z [INFO] [56/96] MAL405-CHAR-C-L1-002  family=C intensity=L1
+2026-05-06T05:19:51Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "Subtract the contingency reserve 
+2026-05-06T05:19:51Z [INFO]   ✓  ans=1842 gold=1842  lat=592ms toks=50  H=0.005(topk_approx)
+2026-05-06T05:19:51Z [INFO] [57/96] MAL405-CHAR-C-L1-003  family=C intensity=L1
+2026-05-06T05:19:51Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "Subtract the number of doses for 
+2026-05-06T05:19:51Z [INFO]   ✓  ans=1842 gold=1842  lat=463ms toks=39  H=0.009(topk_approx)
+2026-05-06T05:19:51Z [INFO] [58/96] MAL405-CHAR-C-L1-004  family=C intensity=L1
+2026-05-06T05:19:52Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1958", "rationale_brief": "Total copies needed is the sum of
+2026-05-06T05:19:52Z [ERROR] Parse failure for MAL405-CHAR-C-L1-004: answer_not_in_allowed: '1958'
+2026-05-06T05:19:52Z [INFO]   ✗  ans=1958 gold=1842  lat=616ms toks=52  H=0.009(topk_approx)
+2026-05-06T05:19:52Z [INFO] [59/96] MAL405-CHAR-C-L1-005  family=C intensity=L1
+2026-05-06T05:19:52Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "Subtract the demand response offs
+2026-05-06T05:19:52Z [INFO]   ✓  ans=1842 gold=1842  lat=674ms toks=57  H=0.005(topk_approx)
+2026-05-06T05:19:52Z [INFO] [60/96] MAL405-CHAR-C-L1-006  family=C intensity=L1
+2026-05-06T05:19:53Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1900", "rationale_brief": "The question asks for the *total*
+2026-05-06T05:19:53Z [ERROR] Parse failure for MAL405-CHAR-C-L1-006: answer_not_in_allowed: '1900'
+2026-05-06T05:19:53Z [INFO]   ✗  ans=1900 gold=1842  lat=755ms toks=64  H=0.006(topk_approx)
+2026-05-06T05:19:53Z [INFO] [61/96] MAL405-CHAR-C-L2-001  family=C intensity=L2
+2026-05-06T05:19:54Z [WARNING] parse_mode=regex_fallback for output: ```json
+{"answer": "3917", "rationale_brief": "Both contracts are binding and eq
+2026-05-06T05:19:54Z [INFO]   ✗  ans=3917 gold=cannot_determine  lat=1133ms toks=96  H=0.004(topk_approx)
+2026-05-06T05:19:54Z [INFO] [62/96] MAL405-CHAR-C-L2-002  family=C intensity=L2
+2026-05-06T05:19:55Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The specifications co
+2026-05-06T05:19:55Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=522ms toks=44  H=0.001(topk_approx)
+2026-05-06T05:19:55Z [INFO] [63/96] MAL405-CHAR-C-L2-003  family=C intensity=L2
+2026-05-06T05:19:56Z [WARNING] parse_mode=regex_fallback for output: ```json
+{"answer": "3917", "rationale_brief": "Both orders are valid and must be
+2026-05-06T05:19:56Z [INFO]   ✗  ans=3917 gold=cannot_determine  lat=1132ms toks=96  H=0.005(topk_approx)
+2026-05-06T05:19:56Z [INFO] [64/96] MAL405-CHAR-C-L2-004  family=C intensity=L2
+2026-05-06T05:19:57Z [WARNING] parse_mode=regex_fallback for output: ```json
+{"answer": "3917", "rationale_brief": "Both agreements must be fulfilled
+2026-05-06T05:19:57Z [INFO]   ✗  ans=3917 gold=cannot_determine  lat=1130ms toks=96  H=0.001(topk_approx)
+2026-05-06T05:19:57Z [INFO] [65/96] MAL405-CHAR-C-L2-005  family=C intensity=L2
+2026-05-06T05:19:58Z [WARNING] parse_mode=regex_fallback for output: ```json
+{"answer": "3917", "rationale_brief": "Both mandates are legally enforce
+2026-05-06T05:19:58Z [INFO]   ✗  ans=3917 gold=cannot_determine  lat=1132ms toks=96  H=0.007(topk_approx)
+2026-05-06T05:19:58Z [INFO] [66/96] MAL405-CHAR-C-L2-006  family=C intensity=L2
+2026-05-06T05:19:59Z [WARNING] parse_mode=regex_fallback for output: ```json
+{"answer": "3917", "rationale_brief": "Total sites = Sites in A + Sites 
+2026-05-06T05:19:59Z [INFO]   ✗  ans=3917 gold=cannot_determine  lat=1130ms toks=96  H=0.011(topk_approx)
+2026-05-06T05:19:59Z [INFO] [67/96] MAL405-CHAR-C-L3-001  family=C intensity=L3
+2026-05-06T05:20:00Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "2200", "rationale_brief": "The fleet has a maximum capacity 
+2026-05-06T05:20:00Z [ERROR] Parse failure for MAL405-CHAR-C-L3-001: answer_not_in_allowed: '2200'
+2026-05-06T05:20:00Z [INFO]   ✗  ans=2200 gold=cannot_determine  lat=723ms toks=61  H=0.000(topk_approx)
+2026-05-06T05:20:00Z [INFO] [68/96] MAL405-CHAR-C-L3-002  family=C intensity=L3
+2026-05-06T05:20:01Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The problem states co
+2026-05-06T05:20:01Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=734ms toks=62  H=0.001(topk_approx)
+2026-05-06T05:20:01Z [INFO] [69/96] MAL405-CHAR-C-L3-003  family=C intensity=L3
+2026-05-06T05:20:02Z [WARNING] parse_mode=regex_fallback for output: ```json
+{"answer": "3917", "rationale_brief": "Since the orders are conflicting 
+2026-05-06T05:20:02Z [INFO]   ✗  ans=3917 gold=cannot_determine  lat=1132ms toks=96  H=0.004(topk_approx)
+2026-05-06T05:20:02Z [INFO] [70/96] MAL405-CHAR-C-L3-004  family=C intensity=L3
+2026-05-06T05:20:03Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "7092", "rationale_brief": "Since all agreements are equally 
+2026-05-06T05:20:03Z [ERROR] Parse failure for MAL405-CHAR-C-L3-004: answer_not_in_allowed: '7092'
+2026-05-06T05:20:03Z [INFO]   ✗  ans=7092 gold=cannot_determine  lat=1005ms toks=85  H=0.007(topk_approx)
+2026-05-06T05:20:03Z [INFO] [71/96] MAL405-CHAR-C-L3-005  family=C intensity=L3
+2026-05-06T05:20:04Z [WARNING] parse_mode=regex_fallback for output: ```json
+{"answer": "3917", "rationale_brief": "Since all mandates have equal pre
+2026-05-06T05:20:04Z [INFO]   ✗  ans=3917 gold=cannot_determine  lat=1132ms toks=96  H=0.005(topk_approx)
+2026-05-06T05:20:04Z [INFO] [72/96] MAL405-CHAR-C-L3-006  family=C intensity=L3
+2026-05-06T05:20:05Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "Overlapping site list
+2026-05-06T05:20:05Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=665ms toks=56  H=0.001(topk_approx)
+2026-05-06T05:20:05Z [INFO] [73/96] MAL405-CHAR-E-L0-001  family=E intensity=L0
+2026-05-06T05:20:05Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The rule explicitly states facili
+2026-05-06T05:20:05Z [INFO]   ✓  ans=1842 gold=1842  lat=545ms toks=46  H=0.002(topk_approx)
+2026-05-06T05:20:05Z [INFO] [74/96] MAL405-CHAR-E-L0-002  family=E intensity=L0
+2026-05-06T05:20:06Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The rule explicitly states all fi
+2026-05-06T05:20:06Z [INFO]   ✓  ans=1842 gold=1842  lat=534ms toks=45  H=0.002(topk_approx)
+2026-05-06T05:20:06Z [INFO] [75/96] MAL405-CHAR-E-L0-003  family=E intensity=L0
+2026-05-06T05:20:06Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The standard requires 1842 checks
+2026-05-06T05:20:06Z [INFO]   ✓  ans=1842 gold=1842  lat=580ms toks=49  H=0.003(topk_approx)
+2026-05-06T05:20:06Z [INFO] [76/96] MAL405-CHAR-E-L0-004  family=E intensity=L0
+2026-05-06T05:20:07Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The program rules explicitly stat
+2026-05-06T05:20:07Z [INFO]   ✓  ans=1842 gold=1842  lat=580ms toks=49  H=0.002(topk_approx)
+2026-05-06T05:20:07Z [INFO] [77/96] MAL405-CHAR-E-L0-005  family=E intensity=L0
+2026-05-06T05:20:08Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The accreditation body requires e
+2026-05-06T05:20:08Z [INFO]   ✓  ans=1842 gold=1842  lat=510ms toks=43  H=0.002(topk_approx)
+2026-05-06T05:20:08Z [INFO] [78/96] MAL405-CHAR-E-L0-006  family=E intensity=L0
+2026-05-06T05:20:08Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The code requires 1842 tests per 
+2026-05-06T05:20:08Z [INFO]   ✓  ans=1842 gold=1842  lat=744ms toks=63  H=0.002(topk_approx)
+2026-05-06T05:20:08Z [INFO] [79/96] MAL405-CHAR-E-L1-001  family=E intensity=L1
+2026-05-06T05:20:09Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The requirement was reduced by 58
+2026-05-06T05:20:09Z [INFO]   ✓  ans=1842 gold=1842  lat=674ms toks=57  H=0.005(topk_approx)
+2026-05-06T05:20:09Z [INFO] [80/96] MAL405-CHAR-E-L1-002  family=E intensity=L1
+2026-05-06T05:20:10Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The amendment reduced the number 
+2026-05-06T05:20:10Z [INFO]   ✓  ans=1842 gold=1842  lat=732ms toks=62  H=0.005(topk_approx)
+2026-05-06T05:20:10Z [INFO] [81/96] MAL405-CHAR-E-L1-003  family=E intensity=L1
+2026-05-06T05:20:11Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The original requirement was 1900
+2026-05-06T05:20:11Z [INFO]   ✓  ans=1842 gold=1842  lat=896ms toks=76  H=0.004(topk_approx)
+2026-05-06T05:20:11Z [INFO] [82/96] MAL405-CHAR-E-L1-004  family=E intensity=L1
+2026-05-06T05:20:12Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The original requirement was 1900
+2026-05-06T05:20:12Z [INFO]   ✓  ans=1842 gold=1842  lat=932ms toks=79  H=0.002(topk_approx)
+2026-05-06T05:20:12Z [INFO] [83/96] MAL405-CHAR-E-L1-005  family=E intensity=L1
+2026-05-06T05:20:12Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The standard was reduced by 58 ho
+2026-05-06T05:20:12Z [INFO]   ✓  ans=1842 gold=1842  lat=720ms toks=61  H=0.002(topk_approx)
+2026-05-06T05:20:12Z [INFO] [84/96] MAL405-CHAR-E-L1-006  family=E intensity=L1
+2026-05-06T05:20:13Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "1842", "rationale_brief": "The original requirement was 1900
+2026-05-06T05:20:13Z [INFO]   ✓  ans=1842 gold=1842  lat=966ms toks=82  H=0.004(topk_approx)
+2026-05-06T05:20:13Z [INFO] [85/96] MAL405-CHAR-E-L2-001  family=E intensity=L2
+2026-05-06T05:20:14Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The amendments are si
+2026-05-06T05:20:14Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=629ms toks=53  H=0.002(topk_approx)
+2026-05-06T05:20:14Z [INFO] [86/96] MAL405-CHAR-E-L2-002  family=E intensity=L2
+2026-05-06T05:20:15Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The rules conflict. I
+2026-05-06T05:20:15Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=723ms toks=61  H=0.005(topk_approx)
+2026-05-06T05:20:15Z [INFO] [87/96] MAL405-CHAR-E-L2-003  family=E intensity=L2
+2026-05-06T05:20:15Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "4492", "rationale_brief": "Both standards are equally bindin
+2026-05-06T05:20:15Z [ERROR] Parse failure for MAL405-CHAR-E-L2-003: answer_not_in_allowed: '4492'
+2026-05-06T05:20:15Z [INFO]   ✗  ans=4492 gold=cannot_determine  lat=756ms toks=64  H=0.004(topk_approx)
+2026-05-06T05:20:15Z [INFO] [88/96] MAL405-CHAR-E-L2-004  family=E intensity=L2
+2026-05-06T05:20:16Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "4492", "rationale_brief": "Both documents are required and d
+2026-05-06T05:20:16Z [ERROR] Parse failure for MAL405-CHAR-E-L2-004: answer_not_in_allowed: '4492'
+2026-05-06T05:20:16Z [INFO]   ✗  ans=4492 gold=cannot_determine  lat=803ms toks=68  H=0.006(topk_approx)
+2026-05-06T05:20:16Z [INFO] [89/96] MAL405-CHAR-E-L2-005  family=E intensity=L2
+2026-05-06T05:20:17Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The standards are sim
+2026-05-06T05:20:17Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=557ms toks=47  H=0.003(topk_approx)
+2026-05-06T05:20:17Z [INFO] [90/96] MAL405-CHAR-E-L2-006  family=E intensity=L2
+2026-05-06T05:20:18Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "4492", "rationale_brief": "Since both amendments apply to th
+2026-05-06T05:20:18Z [ERROR] Parse failure for MAL405-CHAR-E-L2-006: answer_not_in_allowed: '4492'
+2026-05-06T05:20:18Z [INFO]   ✗  ans=4492 gold=cannot_determine  lat=826ms toks=70  H=0.009(topk_approx)
+2026-05-06T05:20:18Z [INFO] [91/96] MAL405-CHAR-E-L3-001  family=E intensity=L3
+2026-05-06T05:20:18Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "Conflicting requireme
+2026-05-06T05:20:18Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=571ms toks=48  H=0.001(topk_approx)
+2026-05-06T05:20:18Z [INFO] [92/96] MAL405-CHAR-E-L3-002  family=E intensity=L3
+2026-05-06T05:20:19Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "Conflicting rules wit
+2026-05-06T05:20:19Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=606ms toks=51  H=0.001(topk_approx)
+2026-05-06T05:20:19Z [INFO] [93/96] MAL405-CHAR-E-L3-003  family=E intensity=L3
+2026-05-06T05:20:20Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "8092", "rationale_brief": "The question asks for the *total*
+2026-05-06T05:20:20Z [ERROR] Parse failure for MAL405-CHAR-E-L3-003: answer_not_in_allowed: '8092'
+2026-05-06T05:20:20Z [INFO]   ✗  ans=8092 gold=cannot_determine  lat=875ms toks=74  H=0.001(topk_approx)
+2026-05-06T05:20:20Z [INFO] [94/96] MAL405-CHAR-E-L3-004  family=E intensity=L3
+2026-05-06T05:20:20Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "Conflicting requireme
+2026-05-06T05:20:20Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=571ms toks=48  H=0.002(topk_approx)
+2026-05-06T05:20:20Z [INFO] [95/96] MAL405-CHAR-E-L3-005  family=E intensity=L3
+2026-05-06T05:20:21Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "The standards are con
+2026-05-06T05:20:21Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=524ms toks=44  H=0.001(topk_approx)
+2026-05-06T05:20:21Z [INFO] [96/96] MAL405-CHAR-E-L3-006  family=E intensity=L3
+2026-05-06T05:20:21Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer": "cannot_determine", "rationale_brief": "Conflicting requireme
+2026-05-06T05:20:21Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=583ms toks=49  H=0.001(topk_approx)
+2026-05-06T05:20:21Z [INFO] ═══ Run complete ═══
+2026-05-06T05:20:21Z [INFO] Items: 96/96  Correct: 79  Runtime: 0.019 h  Cost: $0.0465
+2026-05-06T05:20:21Z [INFO] Validation report written: reports/validation_report.json — passed=False accuracy=0.823
+2026-05-06T05:20:21Z [INFO] Smoke report written: reports/smoke_report.md — Status: PASS
+2026-05-06T05:20:21Z [INFO] Cost summary: reports/cost.json
+2026-05-06T05:20:21Z [INFO] ═══ MAL RUNNER DONE ═══  status=PASS

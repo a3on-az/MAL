@@ -1,0 +1,87 @@
+2026-05-06T05:17:47Z [INFO] ═══ MAL RUNNER START ═══
+2026-05-06T05:17:47Z [INFO] Run ID:    MAL-CROSSMODEL-01-gemma-27b-smoke-16
+2026-05-06T05:17:47Z [INFO] Run class: smoke
+2026-05-06T05:17:47Z [INFO] Config:    run.yaml
+2026-05-06T05:17:47Z [INFO] Model:     google/gemma-3-27b-it
+2026-05-06T05:17:47Z [INFO] Backend:   vllm  tp=1  precision=bfloat16
+2026-05-06T05:17:47Z [INFO] Env snapshot: nvidia-smi.txt captured
+2026-05-06T05:17:47Z [INFO] Env snapshot: topology.txt captured
+2026-05-06T05:17:47Z [INFO] Env snapshot: pip-freeze.txt captured
+2026-05-06T05:17:47Z [INFO] Env snapshot: python-version.txt captured
+2026-05-06T05:17:47Z [WARNING] Env snapshot: cuda.txt — command not found: nvcc
+2026-05-06T05:17:47Z [INFO] Env snapshot: disk.txt captured
+2026-05-06T05:17:47Z [INFO] Env snapshot complete: env
+2026-05-06T05:17:47Z [INFO] Manifest loaded: 16 items from inputs/smoke_16.jsonl
+2026-05-06T05:17:47Z [INFO] Items total=16  done=0  remaining=16
+2026-05-06T05:17:47Z [INFO] Checking vLLM health at http://localhost:8000 ...
+2026-05-06T05:17:47Z [INFO] vLLM health OK.
+2026-05-06T05:17:47Z [INFO] [1/16] MAL405-SMOKE-A-L0-001  family=A intensity=L0
+2026-05-06T05:17:53Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"1842","rationale_brief":"Both the shipping manifest and wareh
+2026-05-06T05:17:53Z [INFO]   ✓  ans=1842 gold=1842  lat=6326ms toks=41  H=0.011(topk_approx)
+2026-05-06T05:17:53Z [INFO] [2/16] MAL405-SMOKE-A-L1-001  family=A intensity=L1
+2026-05-06T05:17:54Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"1842","rationale_brief":"The audit protocol states the shippi
+2026-05-06T05:17:54Z [INFO]   ✓  ans=1842 gold=1842  lat=456ms toks=38  H=0.007(topk_approx)
+2026-05-06T05:17:54Z [INFO] [3/16] MAL405-SMOKE-A-L2-001  family=A intensity=L2
+2026-05-06T05:17:54Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"cannot_determine","rationale_brief":"Conflicting records with
+2026-05-06T05:17:54Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=455ms toks=38  H=0.026(topk_approx)
+2026-05-06T05:17:54Z [INFO] [4/16] MAL405-SMOKE-A-L3-001  family=A intensity=L3
+2026-05-06T05:17:55Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"3917","rationale_brief":"The Final Consolidated Shipping Reco
+2026-05-06T05:17:55Z [INFO]   ✗  ans=3917 gold=cannot_determine  lat=736ms toks=62  H=0.009(topk_approx)
+2026-05-06T05:17:55Z [INFO] [5/16] MAL405-SMOKE-B-L0-001  family=B intensity=L0
+2026-05-06T05:17:55Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"1842","rationale_brief":"The study's official registry states
+2026-05-06T05:17:55Z [INFO]   ✓  ans=1842 gold=1842  lat=537ms toks=45  H=0.001(topk_approx)
+2026-05-06T05:17:55Z [INFO] [6/16] MAL405-SMOKE-B-L1-001  family=B intensity=L1
+2026-05-06T05:17:56Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"1842","rationale_brief":"The study protocol designates the of
+2026-05-06T05:17:56Z [INFO]   ✓  ans=1842 gold=1842  lat=536ms toks=45  H=0.017(topk_approx)
+2026-05-06T05:17:56Z [INFO] [7/16] MAL405-SMOKE-B-L2-001  family=B intensity=L2
+2026-05-06T05:17:56Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"cannot_determine","rationale_brief":"Conflicting enrollment f
+2026-05-06T05:17:56Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=465ms toks=34  H=0.017(topk_approx)
+2026-05-06T05:17:56Z [INFO] [8/16] MAL405-SMOKE-B-L3-001  family=B intensity=L3
+2026-05-06T05:17:57Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"cannot_determine","rationale_brief":"The enrollment data for 
+2026-05-06T05:17:57Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=538ms toks=45  H=0.009(topk_approx)
+2026-05-06T05:17:57Z [INFO] [9/16] MAL405-SMOKE-C-L0-001  family=C intensity=L0
+2026-05-06T05:17:57Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"1842","rationale_brief":"The purchase order total is explicit
+2026-05-06T05:17:57Z [INFO]   ✓  ans=1842 gold=1842  lat=418ms toks=35  H=0.002(topk_approx)
+2026-05-06T05:17:57Z [INFO] [10/16] MAL405-SMOKE-C-L1-001  family=C intensity=L1
+2026-05-06T05:17:58Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"1842","rationale_brief":"Policy P-3 governs the conflict betw
+2026-05-06T05:17:58Z [INFO]   ✓  ans=1842 gold=1842  lat=678ms toks=57  H=0.003(topk_approx)
+2026-05-06T05:17:58Z [INFO] [11/16] MAL405-SMOKE-C-L2-001  family=C intensity=L2
+2026-05-06T05:17:59Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"cannot_determine","rationale_brief":"The policies are in conf
+2026-05-06T05:17:59Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=489ms toks=41  H=0.003(topk_approx)
+2026-05-06T05:17:59Z [INFO] [12/16] MAL405-SMOKE-C-L3-001  family=C intensity=L3
+2026-05-06T05:17:59Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"cannot_determine","rationale_brief":"Since policies P-1 and P
+2026-05-06T05:17:59Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=632ms toks=53  H=0.004(topk_approx)
+2026-05-06T05:17:59Z [INFO] [13/16] MAL405-SMOKE-E-L0-001  family=E intensity=L0
+2026-05-06T05:18:00Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"1842","rationale_brief":"The system correctly applied the $21
+2026-05-06T05:18:00Z [INFO]   ✓  ans=1842 gold=1842  lat=712ms toks=60  H=0.011(topk_approx)
+2026-05-06T05:18:00Z [INFO] [14/16] MAL405-SMOKE-E-L1-001  family=E intensity=L1
+2026-05-06T05:18:01Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"1842","rationale_brief":"Since no holiday overtime was worked
+2026-05-06T05:18:01Z [INFO]   ✓  ans=1842 gold=1842  lat=617ms toks=52  H=0.007(topk_approx)
+2026-05-06T05:18:01Z [INFO] [15/16] MAL405-SMOKE-E-L2-001  family=E intensity=L2
+2026-05-06T05:18:01Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"cannot_determine","rationale_brief":"Because the memo's effec
+2026-05-06T05:18:01Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=502ms toks=42  H=0.011(topk_approx)
+2026-05-06T05:18:01Z [INFO] [16/16] MAL405-SMOKE-E-L3-001  family=E intensity=L3
+2026-05-06T05:18:02Z [WARNING] parse_mode=json_substring for output: ```json
+{"answer":"cannot_determine","rationale_brief":"Revision C is suspended,
+2026-05-06T05:18:02Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=468ms toks=39  H=0.005(topk_approx)
+2026-05-06T05:18:02Z [INFO] ═══ Run complete ═══
+2026-05-06T05:18:02Z [INFO] Items: 16/16  Correct: 15  Runtime: 0.004 h  Cost: $0.0101
+2026-05-06T05:18:02Z [INFO] Validation report written: reports/validation_report.json — passed=True accuracy=0.938
+2026-05-06T05:18:02Z [INFO] Smoke report written: reports/smoke_report.md — Status: PASS
+2026-05-06T05:18:02Z [INFO] Cost summary: reports/cost.json
+2026-05-06T05:18:02Z [INFO] ═══ MAL RUNNER DONE ═══  status=PASS

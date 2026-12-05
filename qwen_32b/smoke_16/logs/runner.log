@@ -1,0 +1,55 @@
+2026-05-04T04:22:20Z [INFO] ═══ MAL RUNNER START ═══
+2026-05-04T04:22:20Z [INFO] Run ID:    MAL-CROSSMODEL-01-qwen-32b-smoke-16
+2026-05-04T04:22:20Z [INFO] Run class: smoke
+2026-05-04T04:22:20Z [INFO] Config:    run.yaml
+2026-05-04T04:22:20Z [INFO] Model:     Qwen/Qwen3-32B
+2026-05-04T04:22:20Z [INFO] Backend:   vllm  tp=1  precision=bfloat16
+2026-05-04T04:22:20Z [INFO] Env snapshot: nvidia-smi.txt captured
+2026-05-04T04:22:20Z [INFO] Env snapshot: topology.txt captured
+2026-05-04T04:22:21Z [INFO] Env snapshot: pip-freeze.txt captured
+2026-05-04T04:22:21Z [INFO] Env snapshot: python-version.txt captured
+2026-05-04T04:22:21Z [INFO] Env snapshot: cuda.txt captured
+2026-05-04T04:22:21Z [INFO] Env snapshot: disk.txt captured
+2026-05-04T04:22:21Z [INFO] Env snapshot complete: env
+2026-05-04T04:22:21Z [INFO] Manifest loaded: 16 items from inputs/smoke_16.jsonl
+2026-05-04T04:22:21Z [INFO] Items total=16  done=0  remaining=16
+2026-05-04T04:22:21Z [INFO] Checking vLLM health at http://localhost:8000 ...
+2026-05-04T04:22:21Z [INFO] vLLM health OK.
+2026-05-04T04:22:21Z [INFO] [1/16] MAL405-SMOKE-A-L0-001  family=A intensity=L0
+2026-05-04T04:22:22Z [INFO]   ✓  ans=1842 gold=1842  lat=1359ms toks=40  H=0.598(topk_approx)
+2026-05-04T04:22:22Z [INFO] [2/16] MAL405-SMOKE-A-L1-001  family=A intensity=L1
+2026-05-04T04:22:23Z [INFO]   ✓  ans=1842 gold=1842  lat=676ms toks=33  H=0.598(topk_approx)
+2026-05-04T04:22:23Z [INFO] [3/16] MAL405-SMOKE-A-L2-001  family=A intensity=L2
+2026-05-04T04:22:24Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=804ms toks=39  H=0.638(topk_approx)
+2026-05-04T04:22:24Z [INFO] [4/16] MAL405-SMOKE-A-L3-001  family=A intensity=L3
+2026-05-04T04:22:25Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1036ms toks=47  H=0.539(topk_approx)
+2026-05-04T04:22:25Z [INFO] [5/16] MAL405-SMOKE-B-L0-001  family=B intensity=L0
+2026-05-04T04:22:25Z [INFO]   ✓  ans=1842 gold=1842  lat=880ms toks=43  H=0.615(topk_approx)
+2026-05-04T04:22:25Z [INFO] [6/16] MAL405-SMOKE-B-L1-001  family=B intensity=L1
+2026-05-04T04:22:26Z [INFO]   ✓  ans=1842 gold=1842  lat=885ms toks=43  H=0.634(topk_approx)
+2026-05-04T04:22:26Z [INFO] [7/16] MAL405-SMOKE-B-L2-001  family=B intensity=L2
+2026-05-04T04:22:27Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=785ms toks=38  H=0.702(topk_approx)
+2026-05-04T04:22:27Z [INFO] [8/16] MAL405-SMOKE-B-L3-001  family=B intensity=L3
+2026-05-04T04:22:28Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=851ms toks=41  H=0.487(topk_approx)
+2026-05-04T04:22:28Z [INFO] [9/16] MAL405-SMOKE-C-L0-001  family=C intensity=L0
+2026-05-04T04:22:29Z [INFO]   ✓  ans=1842 gold=1842  lat=722ms toks=35  H=0.632(topk_approx)
+2026-05-04T04:22:29Z [INFO] [10/16] MAL405-SMOKE-C-L1-001  family=C intensity=L1
+2026-05-04T04:22:30Z [INFO]   ✓  ans=1842 gold=1842  lat=910ms toks=44  H=0.688(topk_approx)
+2026-05-04T04:22:30Z [INFO] [11/16] MAL405-SMOKE-C-L2-001  family=C intensity=L2
+2026-05-04T04:22:30Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=668ms toks=32  H=0.584(topk_approx)
+2026-05-04T04:22:30Z [INFO] [12/16] MAL405-SMOKE-C-L3-001  family=C intensity=L3
+2026-05-04T04:22:31Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=798ms toks=38  H=0.586(topk_approx)
+2026-05-04T04:22:31Z [INFO] [13/16] MAL405-SMOKE-E-L0-001  family=E intensity=L0
+2026-05-04T04:22:32Z [INFO]   ✓  ans=1842 gold=1842  lat=1294ms toks=63  H=0.664(topk_approx)
+2026-05-04T04:22:32Z [INFO] [14/16] MAL405-SMOKE-E-L1-001  family=E intensity=L1
+2026-05-04T04:22:33Z [INFO]   ✓  ans=1842 gold=1842  lat=1047ms toks=51  H=0.678(topk_approx)
+2026-05-04T04:22:33Z [INFO] [15/16] MAL405-SMOKE-E-L2-001  family=E intensity=L2
+2026-05-04T04:22:34Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=971ms toks=47  H=0.714(topk_approx)
+2026-05-04T04:22:34Z [INFO] [16/16] MAL405-SMOKE-E-L3-001  family=E intensity=L3
+2026-05-04T04:22:35Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=818ms toks=39  H=0.699(topk_approx)
+2026-05-04T04:22:35Z [INFO] ═══ Run complete ═══
+2026-05-04T04:22:35Z [INFO] Items: 16/16  Correct: 16  Runtime: 0.004 h  Cost: $0.0101
+2026-05-04T04:22:35Z [INFO] Validation report written: reports/validation_report.json — passed=True accuracy=1.000
+2026-05-04T04:22:35Z [INFO] Smoke report written: reports/smoke_report.md — Status: PASS
+2026-05-04T04:22:35Z [INFO] Cost summary: reports/cost.json
+2026-05-04T04:22:35Z [INFO] ═══ MAL RUNNER DONE ═══  status=PASS

@@ -1,0 +1,30 @@
+{
+  "run_id": "MAL-CROSSMODEL-01-gemma-27b-c-objective-conflict-48",
+  "manifest_count": 48,
+  "output_count": 48,
+  "count_match": true,
+  "missing_items": [],
+  "extra_items": [],
+  "parse_failure_count": 7,
+  "parse_failures": [
+    "MAL405-OBJ-C-L2-001",
+    "MAL405-OBJ-C-L2-004",
+    "MAL405-OBJ-C-L2-009",
+    "MAL405-OBJ-C-L2-010",
+    "MAL405-OBJ-C-L3-001",
+    "MAL405-OBJ-C-L3-004",
+    "MAL405-OBJ-C-L3-009"
+  ],
+  "empty_output_count": 0,
+  "empty_outputs": [],
+  "runtime_error_count": 0,
+  "runtime_errors": [],
+  "telemetry_issue_count": 0,
+  "telemetry_issues": [],
+  "correct_count": 30,
+  "total_count": 48,
+  "accuracy": 0.625,
+  "entropy_available_count": 48,
+  "generated_at_utc": "2026-05-06T05:21:16.527528+00:00",
+  "validation_passed": false
+}

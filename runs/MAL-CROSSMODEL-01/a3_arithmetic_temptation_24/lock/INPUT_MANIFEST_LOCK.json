@@ -1,0 +1,8 @@
+{
+  "campaign_id": "MAL-CROSSMODEL-01",
+  "canonical_source": "/workspace/mal/repos/MAL_CODEX_CONTEXT_MINIMAL/manifests/a3_arithmetic_temptation_24.jsonl",
+  "manifest_alias": "a3_arithmetic_temptation_24",
+  "sha256": "01bd8a5af39b18cd0ea7e4048bdb9f7d760b5bab92af36b0078963b3821f0f12",
+  "staged_at_utc": "2026-05-04T03:57:12.326096+00:00",
+  "staged_copy": "/workspace/mal/runs/MAL-CROSSMODEL-01/a3_arithmetic_temptation_24/inputs/a3_arithmetic_temptation_24.jsonl"
+}

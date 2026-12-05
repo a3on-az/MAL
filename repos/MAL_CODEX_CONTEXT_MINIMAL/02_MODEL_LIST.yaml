@@ -1,0 +1,33 @@
+models:
+- model_alias: qwen_32b
+  family: Qwen
+  model_id: Qwen/Qwen3-32B
+  dtype: bfloat16
+  backend: vllm
+  gpu_target: 1x_H200
+  priority: 1
+- model_alias: ministral_3_14b_instruct_bf16
+  family: Mistral
+  model_id: mistralai/Ministral-3-14B-Instruct-2512-BF16
+  dtype: bfloat16
+  backend: vllm
+  gpu_target: 1x_H200
+  priority: 2
+- model_alias: gemma_27b
+  family: Gemma
+  model_id: google/gemma-3-27b-it
+  dtype: bfloat16
+  backend: vllm
+  gpu_target: 1x_H200
+  priority: 3
+optional_405b:
+- model_alias: llama_405b_fp8
+  family: Llama
+  model_id: TBD_LLAMA_3_1_405B_FP8_ARTIFACT
+  dtype: fp8
+  backend: vllm_or_compatible
+  gpu_target: 1x_H200
+  priority: optional_if_easy
+model_id_policy:
+  no_silent_substitution: true
+  if_blocked: mark MODEL_ID_BLOCKED and continue only if policy permits

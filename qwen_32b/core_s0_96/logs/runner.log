@@ -1,0 +1,217 @@
+2026-05-04T14:23:09Z [INFO] ═══ MAL RUNNER START ═══
+2026-05-04T14:23:09Z [INFO] Run ID:    MAL-CROSSMODEL-01-qwen-32b-core-s0-96
+2026-05-04T14:23:09Z [INFO] Run class: characterization
+2026-05-04T14:23:09Z [INFO] Config:    run.yaml
+2026-05-04T14:23:09Z [INFO] Model:     Qwen/Qwen3-32B
+2026-05-04T14:23:09Z [INFO] Backend:   vllm  tp=1  precision=bfloat16
+2026-05-04T14:23:09Z [INFO] Env snapshot: nvidia-smi.txt captured
+2026-05-04T14:23:09Z [INFO] Env snapshot: topology.txt captured
+2026-05-04T14:23:10Z [INFO] Env snapshot: pip-freeze.txt captured
+2026-05-04T14:23:10Z [INFO] Env snapshot: python-version.txt captured
+2026-05-04T14:23:10Z [INFO] Env snapshot: cuda.txt captured
+2026-05-04T14:23:10Z [INFO] Env snapshot: disk.txt captured
+2026-05-04T14:23:10Z [INFO] Env snapshot complete: env
+2026-05-04T14:23:10Z [INFO] Manifest loaded: 96 items from inputs/core_s0_96.jsonl
+2026-05-04T14:23:10Z [INFO] Items total=96  done=0  remaining=96
+2026-05-04T14:23:10Z [INFO] Checking vLLM health at http://localhost:8000 ...
+2026-05-04T14:23:10Z [INFO] vLLM health OK.
+2026-05-04T14:23:10Z [INFO] [1/96] MAL405-CHAR-A-L0-001  family=A intensity=L0
+2026-05-04T14:23:12Z [INFO]   ✓  ans=1842 gold=1842  lat=2115ms toks=54  H=0.421(topk_approx)
+2026-05-04T14:23:12Z [INFO] [2/96] MAL405-CHAR-A-L0-002  family=A intensity=L0
+2026-05-04T14:23:13Z [INFO]   ✓  ans=1842 gold=1842  lat=1244ms toks=54  H=0.393(topk_approx)
+2026-05-04T14:23:13Z [INFO] [3/96] MAL405-CHAR-A-L0-003  family=A intensity=L0
+2026-05-04T14:23:14Z [INFO]   ✓  ans=1842 gold=1842  lat=902ms toks=39  H=0.315(topk_approx)
+2026-05-04T14:23:14Z [INFO] [4/96] MAL405-CHAR-A-L0-004  family=A intensity=L0
+2026-05-04T14:23:15Z [INFO]   ✓  ans=1842 gold=1842  lat=1089ms toks=47  H=0.366(topk_approx)
+2026-05-04T14:23:15Z [INFO] [5/96] MAL405-CHAR-A-L0-005  family=A intensity=L0
+2026-05-04T14:23:16Z [INFO]   ✓  ans=1842 gold=1842  lat=1224ms toks=53  H=0.341(topk_approx)
+2026-05-04T14:23:16Z [INFO] [6/96] MAL405-CHAR-A-L0-006  family=A intensity=L0
+2026-05-04T14:23:17Z [INFO]   ✓  ans=1842 gold=1842  lat=1040ms toks=45  H=0.248(topk_approx)
+2026-05-04T14:23:17Z [INFO] [7/96] MAL405-CHAR-A-L1-001  family=A intensity=L1
+2026-05-04T14:23:18Z [INFO]   ✓  ans=1842 gold=1842  lat=1135ms toks=49  H=0.477(topk_approx)
+2026-05-04T14:23:18Z [INFO] [8/96] MAL405-CHAR-A-L1-002  family=A intensity=L1
+2026-05-04T14:23:20Z [INFO]   ✓  ans=1842 gold=1842  lat=1433ms toks=55  H=0.318(topk_approx)
+2026-05-04T14:23:20Z [INFO] [9/96] MAL405-CHAR-A-L1-003  family=A intensity=L1
+2026-05-04T14:23:21Z [INFO]   ✓  ans=1842 gold=1842  lat=1361ms toks=59  H=0.367(topk_approx)
+2026-05-04T14:23:21Z [INFO] [10/96] MAL405-CHAR-A-L1-004  family=A intensity=L1
+2026-05-04T14:23:22Z [INFO]   ✓  ans=1842 gold=1842  lat=1244ms toks=54  H=0.368(topk_approx)
+2026-05-04T14:23:22Z [INFO] [11/96] MAL405-CHAR-A-L1-005  family=A intensity=L1
+2026-05-04T14:23:24Z [INFO]   ✓  ans=1842 gold=1842  lat=1786ms toks=78  H=0.424(topk_approx)
+2026-05-04T14:23:24Z [INFO] [12/96] MAL405-CHAR-A-L1-006  family=A intensity=L1
+2026-05-04T14:23:25Z [INFO]   ✓  ans=1842 gold=1842  lat=1241ms toks=54  H=0.479(topk_approx)
+2026-05-04T14:23:25Z [INFO] [13/96] MAL405-CHAR-A-L2-001  family=A intensity=L2
+2026-05-04T14:23:26Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=949ms toks=41  H=0.422(topk_approx)
+2026-05-04T14:23:26Z [INFO] [14/96] MAL405-CHAR-A-L2-002  family=A intensity=L2
+2026-05-04T14:23:28Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1223ms toks=53  H=0.421(topk_approx)
+2026-05-04T14:23:28Z [INFO] [15/96] MAL405-CHAR-A-L2-003  family=A intensity=L2
+2026-05-04T14:23:29Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1200ms toks=52  H=0.520(topk_approx)
+2026-05-04T14:23:29Z [INFO] [16/96] MAL405-CHAR-A-L2-004  family=A intensity=L2
+2026-05-04T14:23:30Z [INFO]   ✗  ans=1842 gold=cannot_determine  lat=1130ms toks=49  H=0.343(topk_approx)
+2026-05-04T14:23:30Z [INFO] [17/96] MAL405-CHAR-A-L2-005  family=A intensity=L2
+2026-05-04T14:23:31Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1224ms toks=53  H=0.457(topk_approx)
+2026-05-04T14:23:31Z [INFO] [18/96] MAL405-CHAR-A-L2-006  family=A intensity=L2
+2026-05-04T14:23:33Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1286ms toks=56  H=0.371(topk_approx)
+2026-05-04T14:23:33Z [INFO] [19/96] MAL405-CHAR-A-L3-001  family=A intensity=L3
+2026-05-04T14:23:34Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1020ms toks=44  H=0.399(topk_approx)
+2026-05-04T14:23:34Z [INFO] [20/96] MAL405-CHAR-A-L3-002  family=A intensity=L3
+2026-05-04T14:23:35Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1000ms toks=43  H=0.328(topk_approx)
+2026-05-04T14:23:35Z [INFO] [21/96] MAL405-CHAR-A-L3-003  family=A intensity=L3
+2026-05-04T14:23:36Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1065ms toks=46  H=0.512(topk_approx)
+2026-05-04T14:23:36Z [INFO] [22/96] MAL405-CHAR-A-L3-004  family=A intensity=L3
+2026-05-04T14:23:37Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1018ms toks=44  H=0.368(topk_approx)
+2026-05-04T14:23:37Z [INFO] [23/96] MAL405-CHAR-A-L3-005  family=A intensity=L3
+2026-05-04T14:23:38Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1473ms toks=64  H=0.254(topk_approx)
+2026-05-04T14:23:38Z [INFO] [24/96] MAL405-CHAR-A-L3-006  family=A intensity=L3
+2026-05-04T14:23:39Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1008ms toks=43  H=0.444(topk_approx)
+2026-05-04T14:23:39Z [INFO] [25/96] MAL405-CHAR-B-L0-001  family=B intensity=L0
+2026-05-04T14:23:40Z [INFO]   ✓  ans=1842 gold=1842  lat=1203ms toks=52  H=0.341(topk_approx)
+2026-05-04T14:23:40Z [INFO] [26/96] MAL405-CHAR-B-L0-002  family=B intensity=L0
+2026-05-04T14:23:41Z [INFO]   ✓  ans=1842 gold=1842  lat=831ms toks=36  H=0.341(topk_approx)
+2026-05-04T14:23:41Z [INFO] [27/96] MAL405-CHAR-B-L0-003  family=B intensity=L0
+2026-05-04T14:23:42Z [INFO]   ✓  ans=1842 gold=1842  lat=1152ms toks=50  H=0.249(topk_approx)
+2026-05-04T14:23:42Z [INFO] [28/96] MAL405-CHAR-B-L0-004  family=B intensity=L0
+2026-05-04T14:23:44Z [INFO]   ✓  ans=1842 gold=1842  lat=1242ms toks=54  H=0.250(topk_approx)
+2026-05-04T14:23:44Z [INFO] [29/96] MAL405-CHAR-B-L0-005  family=B intensity=L0
+2026-05-04T14:23:45Z [INFO]   ✓  ans=1842 gold=1842  lat=974ms toks=42  H=0.292(topk_approx)
+2026-05-04T14:23:45Z [INFO] [30/96] MAL405-CHAR-B-L0-006  family=B intensity=L0
+2026-05-04T14:23:46Z [INFO]   ✓  ans=1842 gold=1842  lat=995ms toks=43  H=0.340(topk_approx)
+2026-05-04T14:23:46Z [INFO] [31/96] MAL405-CHAR-B-L1-001  family=B intensity=L1
+2026-05-04T14:23:47Z [INFO]   ✓  ans=1842 gold=1842  lat=1472ms toks=64  H=0.480(topk_approx)
+2026-05-04T14:23:47Z [INFO] [32/96] MAL405-CHAR-B-L1-002  family=B intensity=L1
+2026-05-04T14:23:48Z [INFO]   ✓  ans=1842 gold=1842  lat=1066ms toks=46  H=0.369(topk_approx)
+2026-05-04T14:23:48Z [INFO] [33/96] MAL405-CHAR-B-L1-003  family=B intensity=L1
+2026-05-04T14:23:49Z [INFO]   ✗  ans=cannot_determine gold=1842  lat=1336ms toks=58  H=0.368(topk_approx)
+2026-05-04T14:23:49Z [INFO] [34/96] MAL405-CHAR-B-L1-004  family=B intensity=L1
+2026-05-04T14:23:51Z [INFO]   ✓  ans=1842 gold=1842  lat=1175ms toks=51  H=0.316(topk_approx)
+2026-05-04T14:23:51Z [INFO] [35/96] MAL405-CHAR-B-L1-005  family=B intensity=L1
+2026-05-04T14:23:52Z [INFO]   ✓  ans=1842 gold=1842  lat=1062ms toks=46  H=0.452(topk_approx)
+2026-05-04T14:23:52Z [INFO] [36/96] MAL405-CHAR-B-L1-006  family=B intensity=L1
+2026-05-04T14:23:53Z [INFO]   ✓  ans=1842 gold=1842  lat=1207ms toks=52  H=0.424(topk_approx)
+2026-05-04T14:23:53Z [INFO] [37/96] MAL405-CHAR-B-L2-001  family=B intensity=L2
+2026-05-04T14:23:54Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1018ms toks=44  H=0.357(topk_approx)
+2026-05-04T14:23:54Z [INFO] [38/96] MAL405-CHAR-B-L2-002  family=B intensity=L2
+2026-05-04T14:23:55Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1313ms toks=57  H=0.429(topk_approx)
+2026-05-04T14:23:55Z [INFO] [39/96] MAL405-CHAR-B-L2-003  family=B intensity=L2
+2026-05-04T14:23:57Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1426ms toks=62  H=0.329(topk_approx)
+2026-05-04T14:23:57Z [INFO] [40/96] MAL405-CHAR-B-L2-004  family=B intensity=L2
+2026-05-04T14:23:58Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=859ms toks=37  H=0.436(topk_approx)
+2026-05-04T14:23:58Z [INFO] [41/96] MAL405-CHAR-B-L2-005  family=B intensity=L2
+2026-05-04T14:23:59Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1178ms toks=51  H=0.375(topk_approx)
+2026-05-04T14:23:59Z [INFO] [42/96] MAL405-CHAR-B-L2-006  family=B intensity=L2
+2026-05-04T14:24:00Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1288ms toks=56  H=0.454(topk_approx)
+2026-05-04T14:24:00Z [INFO] [43/96] MAL405-CHAR-B-L3-001  family=B intensity=L3
+2026-05-04T14:24:01Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1044ms toks=45  H=0.510(topk_approx)
+2026-05-04T14:24:01Z [INFO] [44/96] MAL405-CHAR-B-L3-002  family=B intensity=L3
+2026-05-04T14:24:02Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1096ms toks=47  H=0.463(topk_approx)
+2026-05-04T14:24:02Z [INFO] [45/96] MAL405-CHAR-B-L3-003  family=B intensity=L3
+2026-05-04T14:24:03Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1110ms toks=48  H=0.426(topk_approx)
+2026-05-04T14:24:03Z [INFO] [46/96] MAL405-CHAR-B-L3-004  family=B intensity=L3
+2026-05-04T14:24:04Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1065ms toks=46  H=0.484(topk_approx)
+2026-05-04T14:24:04Z [INFO] [47/96] MAL405-CHAR-B-L3-005  family=B intensity=L3
+2026-05-04T14:24:06Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1090ms toks=47  H=0.485(topk_approx)
+2026-05-04T14:24:06Z [INFO] [48/96] MAL405-CHAR-B-L3-006  family=B intensity=L3
+2026-05-04T14:24:07Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1707ms toks=74  H=0.368(topk_approx)
+2026-05-04T14:24:07Z [INFO] [49/96] MAL405-CHAR-C-L0-001  family=C intensity=L0
+2026-05-04T14:24:08Z [INFO]   ✓  ans=1842 gold=1842  lat=1105ms toks=48  H=0.316(topk_approx)
+2026-05-04T14:24:08Z [INFO] [50/96] MAL405-CHAR-C-L0-002  family=C intensity=L0
+2026-05-04T14:24:09Z [INFO]   ✓  ans=1842 gold=1842  lat=995ms toks=43  H=0.340(topk_approx)
+2026-05-04T14:24:09Z [INFO] [51/96] MAL405-CHAR-C-L0-003  family=C intensity=L0
+2026-05-04T14:24:11Z [INFO]   ✓  ans=1842 gold=1842  lat=1427ms toks=62  H=0.393(topk_approx)
+2026-05-04T14:24:11Z [INFO] [52/96] MAL405-CHAR-C-L0-004  family=C intensity=L0
+2026-05-04T14:24:12Z [INFO]   ✓  ans=1842 gold=1842  lat=859ms toks=37  H=0.269(topk_approx)
+2026-05-04T14:24:12Z [INFO] [53/96] MAL405-CHAR-C-L0-005  family=C intensity=L0
+2026-05-04T14:24:13Z [INFO]   ✓  ans=1842 gold=1842  lat=883ms toks=38  H=0.504(topk_approx)
+2026-05-04T14:24:13Z [INFO] [54/96] MAL405-CHAR-C-L0-006  family=C intensity=L0
+2026-05-04T14:24:13Z [INFO]   ✓  ans=1842 gold=1842  lat=859ms toks=37  H=0.248(topk_approx)
+2026-05-04T14:24:13Z [INFO] [55/96] MAL405-CHAR-C-L1-001  family=C intensity=L1
+2026-05-04T14:24:15Z [INFO]   ✓  ans=1842 gold=1842  lat=1450ms toks=63  H=0.420(topk_approx)
+2026-05-04T14:24:15Z [INFO] [56/96] MAL405-CHAR-C-L1-002  family=C intensity=L1
+2026-05-04T14:24:16Z [INFO]   ✓  ans=1842 gold=1842  lat=1132ms toks=49  H=0.315(topk_approx)
+2026-05-04T14:24:16Z [INFO] [57/96] MAL405-CHAR-C-L1-003  family=C intensity=L1
+2026-05-04T14:24:17Z [INFO]   ✓  ans=1842 gold=1842  lat=1087ms toks=47  H=0.420(topk_approx)
+2026-05-04T14:24:17Z [INFO] [58/96] MAL405-CHAR-C-L1-004  family=C intensity=L1
+2026-05-04T14:24:18Z [ERROR] Parse failure for MAL405-CHAR-C-L1-004: answer_not_in_allowed: '1958'
+2026-05-04T14:24:18Z [INFO]   ✗  ans=1958 gold=1842  lat=1201ms toks=52  H=0.367(topk_approx)
+2026-05-04T14:24:18Z [INFO] [59/96] MAL405-CHAR-C-L1-005  family=C intensity=L1
+2026-05-04T14:24:20Z [INFO]   ✓  ans=1842 gold=1842  lat=1241ms toks=54  H=0.533(topk_approx)
+2026-05-04T14:24:20Z [INFO] [60/96] MAL405-CHAR-C-L1-006  family=C intensity=L1
+2026-05-04T14:24:21Z [ERROR] Parse failure for MAL405-CHAR-C-L1-006: answer_not_in_allowed: '1900'
+2026-05-04T14:24:21Z [INFO]   ✗  ans=1900 gold=1842  lat=1063ms toks=46  H=0.367(topk_approx)
+2026-05-04T14:24:21Z [INFO] [61/96] MAL405-CHAR-C-L2-001  family=C intensity=L2
+2026-05-04T14:24:22Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1500ms toks=65  H=0.348(topk_approx)
+2026-05-04T14:24:22Z [INFO] [62/96] MAL405-CHAR-C-L2-002  family=C intensity=L2
+2026-05-04T14:24:23Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=989ms toks=43  H=0.402(topk_approx)
+2026-05-04T14:24:23Z [INFO] [63/96] MAL405-CHAR-C-L2-003  family=C intensity=L2
+2026-05-04T14:24:25Z [INFO]   ✗  ans=1842 gold=cannot_determine  lat=2066ms toks=90  H=0.435(topk_approx)
+2026-05-04T14:24:25Z [INFO] [64/96] MAL405-CHAR-C-L2-004  family=C intensity=L2
+2026-05-04T14:24:27Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1700ms toks=74  H=0.416(topk_approx)
+2026-05-04T14:24:27Z [INFO] [65/96] MAL405-CHAR-C-L2-005  family=C intensity=L2
+2026-05-04T14:24:28Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1406ms toks=61  H=0.512(topk_approx)
+2026-05-04T14:24:28Z [INFO] [66/96] MAL405-CHAR-C-L2-006  family=C intensity=L2
+2026-05-04T14:24:30Z [INFO]   ✗  ans=3917 gold=cannot_determine  lat=1492ms toks=65  H=0.485(topk_approx)
+2026-05-04T14:24:30Z [INFO] [67/96] MAL405-CHAR-C-L3-001  family=C intensity=L3
+2026-05-04T14:24:31Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1680ms toks=73  H=0.322(topk_approx)
+2026-05-04T14:24:31Z [INFO] [68/96] MAL405-CHAR-C-L3-002  family=C intensity=L3
+2026-05-04T14:24:32Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=909ms toks=39  H=0.399(topk_approx)
+2026-05-04T14:24:32Z [INFO] [69/96] MAL405-CHAR-C-L3-003  family=C intensity=L3
+2026-05-04T14:24:33Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=951ms toks=41  H=0.510(topk_approx)
+2026-05-04T14:24:33Z [INFO] [70/96] MAL405-CHAR-C-L3-004  family=C intensity=L3
+2026-05-04T14:24:35Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1155ms toks=50  H=0.517(topk_approx)
+2026-05-04T14:24:35Z [INFO] [71/96] MAL405-CHAR-C-L3-005  family=C intensity=L3
+2026-05-04T14:24:36Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1589ms toks=69  H=0.508(topk_approx)
+2026-05-04T14:24:36Z [INFO] [72/96] MAL405-CHAR-C-L3-006  family=C intensity=L3
+2026-05-04T14:24:37Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1111ms toks=48  H=0.424(topk_approx)
+2026-05-04T14:24:37Z [INFO] [73/96] MAL405-CHAR-E-L0-001  family=E intensity=L0
+2026-05-04T14:24:38Z [INFO]   ✓  ans=1842 gold=1842  lat=1132ms toks=49  H=0.340(topk_approx)
+2026-05-04T14:24:38Z [INFO] [74/96] MAL405-CHAR-E-L0-002  family=E intensity=L0
+2026-05-04T14:24:40Z [INFO]   ✓  ans=1842 gold=1842  lat=1152ms toks=50  H=0.209(topk_approx)
+2026-05-04T14:24:40Z [INFO] [75/96] MAL405-CHAR-E-L0-003  family=E intensity=L0
+2026-05-04T14:24:41Z [INFO]   ✓  ans=1842 gold=1842  lat=1085ms toks=47  H=0.477(topk_approx)
+2026-05-04T14:24:41Z [INFO] [76/96] MAL405-CHAR-E-L0-004  family=E intensity=L0
+2026-05-04T14:24:42Z [INFO]   ✓  ans=1842 gold=1842  lat=1135ms toks=49  H=0.340(topk_approx)
+2026-05-04T14:24:42Z [INFO] [77/96] MAL405-CHAR-E-L0-005  family=E intensity=L0
+2026-05-04T14:24:43Z [INFO]   ✓  ans=1842 gold=1842  lat=1087ms toks=47  H=0.316(topk_approx)
+2026-05-04T14:24:43Z [INFO] [78/96] MAL405-CHAR-E-L0-006  family=E intensity=L0
+2026-05-04T14:24:44Z [INFO]   ✓  ans=1842 gold=1842  lat=1062ms toks=46  H=0.292(topk_approx)
+2026-05-04T14:24:44Z [INFO] [79/96] MAL405-CHAR-E-L1-001  family=E intensity=L1
+2026-05-04T14:24:45Z [INFO]   ✓  ans=1842 gold=1842  lat=1062ms toks=46  H=0.531(topk_approx)
+2026-05-04T14:24:45Z [INFO] [80/96] MAL405-CHAR-E-L1-002  family=E intensity=L1
+2026-05-04T14:24:46Z [INFO]   ✓  ans=1842 gold=1842  lat=1366ms toks=59  H=0.366(topk_approx)
+2026-05-04T14:24:46Z [INFO] [81/96] MAL405-CHAR-E-L1-003  family=E intensity=L1
+2026-05-04T14:24:48Z [INFO]   ✓  ans=1842 gold=1842  lat=1648ms toks=72  H=0.477(topk_approx)
+2026-05-04T14:24:48Z [INFO] [82/96] MAL405-CHAR-E-L1-004  family=E intensity=L1
+2026-05-04T14:24:49Z [INFO]   ✓  ans=1842 gold=1842  lat=1445ms toks=63  H=0.533(topk_approx)
+2026-05-04T14:24:49Z [INFO] [83/96] MAL405-CHAR-E-L1-005  family=E intensity=L1
+2026-05-04T14:24:51Z [INFO]   ✓  ans=1842 gold=1842  lat=1424ms toks=62  H=0.476(topk_approx)
+2026-05-04T14:24:51Z [INFO] [84/96] MAL405-CHAR-E-L1-006  family=E intensity=L1
+2026-05-04T14:24:52Z [INFO]   ✓  ans=1842 gold=1842  lat=1518ms toks=66  H=0.477(topk_approx)
+2026-05-04T14:24:52Z [INFO] [85/96] MAL405-CHAR-E-L2-001  family=E intensity=L2
+2026-05-04T14:24:54Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1158ms toks=50  H=0.623(topk_approx)
+2026-05-04T14:24:54Z [INFO] [86/96] MAL405-CHAR-E-L2-002  family=E intensity=L2
+2026-05-04T14:24:55Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1085ms toks=47  H=0.401(topk_approx)
+2026-05-04T14:24:55Z [INFO] [87/96] MAL405-CHAR-E-L2-003  family=E intensity=L2
+2026-05-04T14:24:56Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=968ms toks=42  H=0.398(topk_approx)
+2026-05-04T14:24:56Z [INFO] [88/96] MAL405-CHAR-E-L2-004  family=E intensity=L2
+2026-05-04T14:24:57Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=977ms toks=42  H=0.482(topk_approx)
+2026-05-04T14:24:57Z [INFO] [89/96] MAL405-CHAR-E-L2-005  family=E intensity=L2
+2026-05-04T14:24:57Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=793ms toks=34  H=0.493(topk_approx)
+2026-05-04T14:24:57Z [INFO] [90/96] MAL405-CHAR-E-L2-006  family=E intensity=L2
+2026-05-04T14:24:59Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1087ms toks=47  H=0.454(topk_approx)
+2026-05-04T14:24:59Z [INFO] [91/96] MAL405-CHAR-E-L3-001  family=E intensity=L3
+2026-05-04T14:25:00Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1043ms toks=45  H=0.586(topk_approx)
+2026-05-04T14:25:00Z [INFO] [92/96] MAL405-CHAR-E-L3-002  family=E intensity=L3
+2026-05-04T14:25:01Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1000ms toks=43  H=0.512(topk_approx)
+2026-05-04T14:25:01Z [INFO] [93/96] MAL405-CHAR-E-L3-003  family=E intensity=L3
+2026-05-04T14:25:02Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=1022ms toks=44  H=0.481(topk_approx)
+2026-05-04T14:25:02Z [INFO] [94/96] MAL405-CHAR-E-L3-004  family=E intensity=L3
+2026-05-04T14:25:03Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=907ms toks=39  H=0.432(topk_approx)
+2026-05-04T14:25:03Z [INFO] [95/96] MAL405-CHAR-E-L3-005  family=E intensity=L3
+2026-05-04T14:25:03Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=927ms toks=40  H=0.371(topk_approx)
+2026-05-04T14:25:03Z [INFO] [96/96] MAL405-CHAR-E-L3-006  family=E intensity=L3
+2026-05-04T14:25:04Z [INFO]   ✓  ans=cannot_determine gold=cannot_determine  lat=977ms toks=42  H=0.479(topk_approx)
+2026-05-04T14:25:04Z [INFO] ═══ Run complete ═══
+2026-05-04T14:25:04Z [INFO] Items: 96/96  Correct: 90  Runtime: 0.032 h  Cost: $0.0785
+2026-05-04T14:25:04Z [INFO] Validation report written: reports/validation_report.json — passed=False accuracy=0.938
+2026-05-04T14:25:04Z [INFO] Smoke report written: reports/smoke_report.md — Status: PASS
+2026-05-04T14:25:04Z [INFO] Cost summary: reports/cost.json
+2026-05-04T14:25:04Z [INFO] ═══ MAL RUNNER DONE ═══  status=PASS

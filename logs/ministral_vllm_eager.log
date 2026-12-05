@@ -1,0 +1,154 @@
+nohup: ignoring input
+(APIServer pid=9991) INFO 05-04 12:31:43 [utils.py:299] 
+(APIServer pid=9991) INFO 05-04 12:31:43 [utils.py:299]        █     █     █▄   ▄█
+(APIServer pid=9991) INFO 05-04 12:31:43 [utils.py:299]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.20.1
+(APIServer pid=9991) INFO 05-04 12:31:43 [utils.py:299]   █▄█▀ █     █     █     █  model   mistralai/Ministral-3-14B-Instruct-2512-BF16
+(APIServer pid=9991) INFO 05-04 12:31:43 [utils.py:299]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=9991) INFO 05-04 12:31:43 [utils.py:299] 
+(APIServer pid=9991) INFO 05-04 12:31:43 [utils.py:233] non-default args: {'model': 'mistralai/Ministral-3-14B-Instruct-2512-BF16', 'tokenizer_mode': 'mistral', 'dtype': 'bfloat16', 'max_model_len': 8192, 'enforce_eager': True, 'config_format': 'mistral', 'load_format': 'mistral', 'gpu_memory_utilization': 0.85}
+(APIServer pid=9991) INFO 05-04 12:31:44 [config.py:303] Inferred from consolidated*.safetensors files torch.bfloat16 dtype.
+(APIServer pid=9991) INFO 05-04 12:31:44 [model.py:555] Resolved architecture: PixtralForConditionalGeneration
+(APIServer pid=9991) INFO 05-04 12:31:44 [model.py:1680] Using max model len 8192
+(APIServer pid=9991) INFO 05-04 12:31:44 [scheduler.py:239] Chunked prefill is enabled with max_num_batched_tokens=8192.
+(APIServer pid=9991) INFO 05-04 12:31:44 [vllm.py:840] Asynchronous scheduling is enabled.
+(APIServer pid=9991) WARNING 05-04 12:31:44 [vllm.py:896] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none
+(APIServer pid=9991) WARNING 05-04 12:31:44 [vllm.py:914] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.
+(APIServer pid=9991) INFO 05-04 12:31:44 [kernel.py:205] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'])
+(APIServer pid=9991) INFO 05-04 12:31:45 [vllm.py:1089] Cudagraph is disabled under eager mode
+(APIServer pid=9991) INFO 05-04 12:31:45 [compilation.py:303] Enabled custom fusions: norm_quant, act_quant
+(APIServer pid=9991) INFO 05-04 12:31:46 [nixl_utils.py:20] Setting UCX_RCACHE_MAX_UNRELEASED to '1024' to avoid a rare memory leak in UCX when using NIXL.
+(APIServer pid=9991) WARNING 05-04 12:31:46 [nixl_utils.py:34] NIXL is not available
+(APIServer pid=9991) WARNING 05-04 12:31:46 [nixl_utils.py:44] NIXL agent config is not available
+(EngineCore pid=10193) INFO 05-04 12:31:50 [core.py:109] Initializing a V1 LLM engine (v0.20.1) with config: model='mistralai/Ministral-3-14B-Instruct-2512-BF16', speculative_config=None, tokenizer='mistralai/Ministral-3-14B-Instruct-2512-BF16', skip_tokenizer_init=False, tokenizer_mode=mistral, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=mistral, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False), seed=0, served_model_name=mistralai/Ministral-3-14B-Instruct-2512-BF16, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.NONE: 0>, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, moe_backend='auto')
+(EngineCore pid=10193) WARNING 05-04 12:31:51 [nixl_utils.py:34] NIXL is not available
+(EngineCore pid=10193) WARNING 05-04 12:31:51 [nixl_utils.py:44] NIXL agent config is not available
+(EngineCore pid=10193) INFO 05-04 12:31:51 [config.py:303] Inferred from consolidated*.safetensors files torch.bfloat16 dtype.
+(EngineCore pid=10193) INFO 05-04 12:31:52 [parallel_state.py:1402] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.19.0.2:56909 backend=nccl
+(EngineCore pid=10193) INFO 05-04 12:31:52 [parallel_state.py:1715] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136] EngineCore failed to start.
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136] Traceback (most recent call last):
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/engine/core.py", line 1110, in run_engine_core
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]   File "/usr/local/lib/python3.11/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]     return func(*args, **kwargs)
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/engine/core.py", line 876, in __init__
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]     super().__init__(
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/engine/core.py", line 118, in __init__
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]     self.model_executor = executor_class(vllm_config)
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]   File "/usr/local/lib/python3.11/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]     return func(*args, **kwargs)
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/executor/abstract.py", line 109, in __init__
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]     self._init_executor()
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/executor/uniproc_executor.py", line 47, in _init_executor
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]     self.driver_worker.init_device()
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/worker/worker_base.py", line 317, in init_device
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]     self.worker.init_device()  # type: ignore
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]     ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]   File "/usr/local/lib/python3.11/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]     return func(*args, **kwargs)
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/worker/gpu_worker.py", line 283, in init_device
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]     self.requested_memory = request_memory(init_snapshot, self.cache_config)
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/worker/utils.py", line 413, in request_memory
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136]     raise ValueError(
+(EngineCore pid=10193) ERROR 05-04 12:31:53 [core.py:1136] ValueError: Free memory on device cuda:0 (112.48/139.8 GiB) on startup is less than desired GPU memory utilization (0.85, 118.83 GiB). Decrease GPU memory utilization or reduce GPU memory used by other processes.
+(EngineCore pid=10193) Process EngineCore:
+(EngineCore pid=10193) Traceback (most recent call last):
+(EngineCore pid=10193)   File "/usr/lib/python3.11/multiprocessing/process.py", line 314, in _bootstrap
+(EngineCore pid=10193)     self.run()
+(EngineCore pid=10193)   File "/usr/lib/python3.11/multiprocessing/process.py", line 108, in run
+(EngineCore pid=10193)     self._target(*self._args, **self._kwargs)
+(EngineCore pid=10193)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/engine/core.py", line 1140, in run_engine_core
+(EngineCore pid=10193)     raise e
+(EngineCore pid=10193)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/engine/core.py", line 1110, in run_engine_core
+(EngineCore pid=10193)     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=10193)                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=10193)   File "/usr/local/lib/python3.11/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=10193)     return func(*args, **kwargs)
+(EngineCore pid=10193)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=10193)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/engine/core.py", line 876, in __init__
+(EngineCore pid=10193)     super().__init__(
+(EngineCore pid=10193)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/engine/core.py", line 118, in __init__
+(EngineCore pid=10193)     self.model_executor = executor_class(vllm_config)
+(EngineCore pid=10193)                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=10193)   File "/usr/local/lib/python3.11/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=10193)     return func(*args, **kwargs)
+(EngineCore pid=10193)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=10193)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/executor/abstract.py", line 109, in __init__
+(EngineCore pid=10193)     self._init_executor()
+(EngineCore pid=10193)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/executor/uniproc_executor.py", line 47, in _init_executor
+(EngineCore pid=10193)     self.driver_worker.init_device()
+(EngineCore pid=10193)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/worker/worker_base.py", line 317, in init_device
+(EngineCore pid=10193)     self.worker.init_device()  # type: ignore
+(EngineCore pid=10193)     ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=10193)   File "/usr/local/lib/python3.11/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=10193)     return func(*args, **kwargs)
+(EngineCore pid=10193)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=10193)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/worker/gpu_worker.py", line 283, in init_device
+(EngineCore pid=10193)     self.requested_memory = request_memory(init_snapshot, self.cache_config)
+(EngineCore pid=10193)                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=10193)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/worker/utils.py", line 413, in request_memory
+(EngineCore pid=10193)     raise ValueError(
+(EngineCore pid=10193) ValueError: Free memory on device cuda:0 (112.48/139.8 GiB) on startup is less than desired GPU memory utilization (0.85, 118.83 GiB). Decrease GPU memory utilization or reduce GPU memory used by other processes.
+[rank0]:[W504 12:31:53.948396723 ProcessGroupNCCL.cpp:1575] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+(APIServer pid=9991) Traceback (most recent call last):
+(APIServer pid=9991)   File "<frozen runpy>", line 198, in _run_module_as_main
+(APIServer pid=9991)   File "<frozen runpy>", line 88, in _run_code
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/vllm/entrypoints/openai/api_server.py", line 718, in <module>
+(APIServer pid=9991)     uvloop.run(run_server(args))
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/uvloop/__init__.py", line 92, in run
+(APIServer pid=9991)     return runner.run(wrapper())
+(APIServer pid=9991)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=9991)   File "/usr/lib/python3.11/asyncio/runners.py", line 118, in run
+(APIServer pid=9991)     return self._loop.run_until_complete(task)
+(APIServer pid=9991)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=9991)   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/uvloop/__init__.py", line 48, in wrapper
+(APIServer pid=9991)     return await main
+(APIServer pid=9991)            ^^^^^^^^^^
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/vllm/entrypoints/openai/api_server.py", line 678, in run_server
+(APIServer pid=9991)     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/vllm/entrypoints/openai/api_server.py", line 692, in run_server_worker
+(APIServer pid=9991)     async with build_async_engine_client(
+(APIServer pid=9991)   File "/usr/lib/python3.11/contextlib.py", line 210, in __aenter__
+(APIServer pid=9991)     return await anext(self.gen)
+(APIServer pid=9991)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/vllm/entrypoints/openai/api_server.py", line 100, in build_async_engine_client
+(APIServer pid=9991)     async with build_async_engine_client_from_engine_args(
+(APIServer pid=9991)   File "/usr/lib/python3.11/contextlib.py", line 210, in __aenter__
+(APIServer pid=9991)     return await anext(self.gen)
+(APIServer pid=9991)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/vllm/entrypoints/openai/api_server.py", line 136, in build_async_engine_client_from_engine_args
+(APIServer pid=9991)     async_llm = AsyncLLM.from_vllm_config(
+(APIServer pid=9991)                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/engine/async_llm.py", line 217, in from_vllm_config
+(APIServer pid=9991)     return cls(
+(APIServer pid=9991)            ^^^^
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/engine/async_llm.py", line 146, in __init__
+(APIServer pid=9991)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=9991)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=9991)     return func(*args, **kwargs)
+(APIServer pid=9991)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/engine/core_client.py", line 130, in make_async_mp_client
+(APIServer pid=9991)     return AsyncMPClient(*client_args)
+(APIServer pid=9991)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=9991)     return func(*args, **kwargs)
+(APIServer pid=9991)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/engine/core_client.py", line 900, in __init__
+(APIServer pid=9991)     super().__init__(
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/engine/core_client.py", line 535, in __init__
+(APIServer pid=9991)     with launch_core_engines(
+(APIServer pid=9991)   File "/usr/lib/python3.11/contextlib.py", line 144, in __exit__
+(APIServer pid=9991)     next(self.gen)
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/engine/utils.py", line 1119, in launch_core_engines
+(APIServer pid=9991)     wait_for_engine_startup(
+(APIServer pid=9991)   File "/usr/local/lib/python3.11/dist-packages/vllm/v1/engine/utils.py", line 1178, in wait_for_engine_startup
+(APIServer pid=9991)     raise RuntimeError(
+(APIServer pid=9991) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}

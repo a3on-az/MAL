@@ -1,0 +1,11 @@
+{
+  "campaign_id": "MAL-CROSSMODEL-01",
+  "canonical_manifest_source": "/workspace/mal/runs/MAL-CROSSMODEL-01/s2_rescue_targeted_48/inputs/s2_rescue_targeted_48.jsonl",
+  "config_file": "/workspace/mal/runs/MAL-CROSSMODEL-01/gemma_27b/s2_rescue_targeted_48/run.yaml",
+  "generated_at_utc": "2026-05-04T03:57:12.667606+00:00",
+  "manifest_alias": "s2_rescue_targeted_48",
+  "materialization_status": "READY",
+  "model_alias": "gemma_27b",
+  "sha256": "7932cb59b8a839424a549efcc942f30a4e0fd66043f35f9edaeeb5d3559b1cd7",
+  "staged_manifest_copy": "/workspace/mal/runs/MAL-CROSSMODEL-01/gemma_27b/s2_rescue_targeted_48/inputs/s2_rescue_targeted_48.jsonl"
+}

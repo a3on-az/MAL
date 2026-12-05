@@ -1,0 +1,11 @@
+{
+  "provider": "unknown",
+  "gpu_type": "unknown",
+  "gpu_count": 8,
+  "cost_per_gpu_hour": 2.44,
+  "node_cost_per_hour": 19.52,
+  "started_at_utc": "2026-05-06T09:49:17.062177+00:00",
+  "completed_at_utc": "2026-05-06T09:49:43.732528+00:00",
+  "runtime_hours": 0.0074,
+  "estimated_cost_usd": 0.1446
+}

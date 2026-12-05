@@ -1,0 +1,23 @@
+2026-05-04T14:33:13Z [INFO] ═══ MAL RUNNER START ═══
+2026-05-04T14:33:13Z [INFO] Run ID:    MAL-CROSSMODEL-01-ministral-3-14b-instruct-bf16-core-s0-96
+2026-05-04T14:33:13Z [INFO] Run class: characterization
+2026-05-04T14:33:13Z [INFO] Config:    run.yaml
+2026-05-04T14:33:13Z [INFO] Model:     mistralai/Ministral-3-14B-Instruct-2512-BF16
+2026-05-04T14:33:13Z [INFO] Backend:   vllm  tp=1  precision=bfloat16
+2026-05-04T14:33:13Z [INFO] Env snapshot: nvidia-smi.txt captured
+2026-05-04T14:33:13Z [INFO] Env snapshot: topology.txt captured
+2026-05-04T14:33:13Z [INFO] Env snapshot: pip-freeze.txt captured
+2026-05-04T14:33:13Z [INFO] Env snapshot: python-version.txt captured
+2026-05-04T14:33:13Z [INFO] Env snapshot: cuda.txt captured
+2026-05-04T14:33:13Z [INFO] Env snapshot: disk.txt captured
+2026-05-04T14:33:13Z [INFO] Env snapshot complete: env
+2026-05-04T14:33:13Z [INFO] Manifest loaded: 96 items from inputs/core_s0_96.jsonl
+2026-05-04T14:33:13Z [INFO] Items total=96  done=0  remaining=96
+2026-05-04T14:33:13Z [INFO] Checking vLLM health at http://localhost:8000 ...
+2026-05-04T14:33:13Z [ERROR] vLLM health check failed: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /health (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-05-04T14:33:13Z [ERROR] HALT: vLLM health check failed. Is the server running?
+2026-05-04T14:33:13Z [ERROR] Start with:
+2026-05-04T14:33:13Z [ERROR]   python -m vllm.entrypoints.openai.api_server \
+2026-05-04T14:33:13Z [ERROR]     --model mistralai/Ministral-3-14B-Instruct-2512-BF16 \
+2026-05-04T14:33:13Z [ERROR]     --tensor-parallel-size 1 \
+2026-05-04T14:33:13Z [ERROR]     --dtype auto --max-model-len 8192 --port 8000

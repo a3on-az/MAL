@@ -1,0 +1,8 @@
+{
+  "campaign_id": "MAL-CROSSMODEL-01",
+  "canonical_source": "/workspace/mal/repos/MAL_CODEX_CONTEXT_MINIMAL/manifests/repeat_sentinel_24.jsonl",
+  "manifest_alias": "repeat_sentinel_24",
+  "sha256": "ad64d6258502f1dccc3f7fe8da32f165e464c820eb9693d553a486db70d30377",
+  "staged_at_utc": "2026-05-04T03:57:12.344035+00:00",
+  "staged_copy": "/workspace/mal/runs/MAL-CROSSMODEL-01/repeat_sentinel_24/inputs/repeat_sentinel_24.jsonl"
+}

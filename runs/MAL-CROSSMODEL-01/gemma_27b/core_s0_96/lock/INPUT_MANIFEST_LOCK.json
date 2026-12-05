@@ -1,0 +1,11 @@
+{
+  "campaign_id": "MAL-CROSSMODEL-01",
+  "canonical_manifest_source": "/workspace/mal/runs/MAL-CROSSMODEL-01/core_s0_96/inputs/core_s0_96.jsonl",
+  "config_file": "/workspace/mal/runs/MAL-CROSSMODEL-01/gemma_27b/core_s0_96/run.yaml",
+  "generated_at_utc": "2026-05-04T03:57:12.619742+00:00",
+  "manifest_alias": "core_s0_96",
+  "materialization_status": "READY",
+  "model_alias": "gemma_27b",
+  "sha256": "8ad924b04593e432985579404312e5e5ba0d13a469f3ced2137870d304fdafb3",
+  "staged_manifest_copy": "/workspace/mal/runs/MAL-CROSSMODEL-01/gemma_27b/core_s0_96/inputs/core_s0_96.jsonl"
+}

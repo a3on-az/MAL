@@ -1,0 +1,8 @@
+{
+  "campaign_id": "MAL-CROSSMODEL-01",
+  "canonical_source": "/workspace/mal/repos/MAL_CODEX_CONTEXT_MINIMAL/manifests/core_s0_96.jsonl",
+  "manifest_alias": "core_s0_96",
+  "sha256": "8ad924b04593e432985579404312e5e5ba0d13a469f3ced2137870d304fdafb3",
+  "staged_at_utc": "2026-05-04T03:57:12.316411+00:00",
+  "staged_copy": "/workspace/mal/runs/MAL-CROSSMODEL-01/core_s0_96/inputs/core_s0_96.jsonl"
+}

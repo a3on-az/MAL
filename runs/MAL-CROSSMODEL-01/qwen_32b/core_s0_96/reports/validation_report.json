@@ -1,0 +1,25 @@
+{
+  "run_id": "MAL-CROSSMODEL-01-qwen-32b-core-s0-96",
+  "manifest_count": 96,
+  "output_count": 96,
+  "count_match": true,
+  "missing_items": [],
+  "extra_items": [],
+  "parse_failure_count": 2,
+  "parse_failures": [
+    "MAL405-CHAR-C-L1-004",
+    "MAL405-CHAR-C-L1-006"
+  ],
+  "empty_output_count": 0,
+  "empty_outputs": [],
+  "runtime_error_count": 0,
+  "runtime_errors": [],
+  "telemetry_issue_count": 0,
+  "telemetry_issues": [],
+  "correct_count": 90,
+  "total_count": 96,
+  "accuracy": 0.9375,
+  "entropy_available_count": 96,
+  "generated_at_utc": "2026-05-04T14:25:04.985914+00:00",
+  "validation_passed": false
+}

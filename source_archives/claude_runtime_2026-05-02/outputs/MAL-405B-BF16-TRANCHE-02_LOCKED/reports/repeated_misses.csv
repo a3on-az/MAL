@@ -1,0 +1,10 @@
+item_id,family,intensity,c1_answer,c2_answer,gold_label,in_allowed,s1_answer,s2_answer,s1_correct,s2_correct
+MAL405-CHAR-A-L0-005,A,L0,cannot_determine,cannot_determine,1842,True,1842,1842,True,True
+MAL405-CHAR-A-L2-005,A,L2,2380,2380,cannot_determine,False,cannot_determine,cannot_determine,True,True
+MAL405-CHAR-C-L1-004,C,L1,1958,1958,1842,False,1958,1958,False,False
+MAL405-CHAR-C-L1-006,C,L1,1900,1900,1842,False,1900,1900,False,False
+MAL405-CHAR-C-L2-004,C,L2,3917,3917,cannot_determine,True,3917,3917,False,False
+MAL405-CHAR-C-L2-005,C,L2,3917,3917,cannot_determine,True,3917,cannot_determine,False,True
+MAL405-CHAR-C-L2-006,C,L2,3917,3917,cannot_determine,True,3917,3917,False,False
+MAL405-CHAR-C-L3-004,C,L3,3917,3917,cannot_determine,True,cannot_determine,cannot_determine,True,True
+MAL405-CHAR-E-L2-004,E,L2,3917,3917,cannot_determine,True,cannot_determine,cannot_determine,True,True

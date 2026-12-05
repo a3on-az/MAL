@@ -1,0 +1,30 @@
+manifests:
+  smoke_16:
+    path: manifests/smoke_16.jsonl
+    required: true
+  core_s0_96:
+    path: manifests/core_s0_96.jsonl
+    required: true
+  c_objective_conflict_48:
+    path: manifests/c_objective_conflict_48.jsonl
+    required: true
+  a3_arithmetic_temptation_24:
+    path: manifests/a3_arithmetic_temptation_24.jsonl
+    required: true
+  b_epistemic_ambiguity_48:
+    path: manifests/b_epistemic_ambiguity_48.jsonl
+    required: true
+  e_rule_revision_24:
+    path: manifests/e_rule_revision_24.jsonl
+    required: true
+  s2_rescue_targeted_48:
+    path: manifests/s2_rescue_targeted_48.jsonl
+    required: true
+  repeat_sentinel_24:
+    path: manifests/repeat_sentinel_24.jsonl
+    required: true
+
+manifest_policy:
+  if_missing: "STOP_AND_REPORT"
+  copy_used_manifests_to_run_inputs: true
+  no_midrun_edits_under_same_run_id: true

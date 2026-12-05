@@ -1,0 +1,17 @@
+{
+  "model": "google/gemma-3-27b-it",
+  "overall_accuracy": 0.775,
+  "phenotype": "numeric_over_resolution",
+  "primary_failure_modes": {
+    "3917": 20,
+    "1842": 1,
+    "1958": 1,
+    "1900": 1,
+    "2200": 2,
+    "7092": 1,
+    "4492": 5,
+    "8092": 2,
+    "2100": 2,
+    "7992": 1
+  }
+}

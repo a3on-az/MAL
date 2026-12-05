@@ -1,0 +1,10 @@
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs            28G  1.5M   28G   1% /run
+efivarfs        256K   20K  232K   8% /sys/firmware/efi/efivars
+/dev/vda4       484G   97G  337G  23% /
+tmpfs           136G  4.0K  136G   1% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/vda3       881M  105M  714M  13% /boot
+/dev/vda2       105M  6.2M   99M   6% /boot/efi
+tmpfs            28G   12K   28G   1% /run/user/0
+overlay         484G   97G  337G  23% /var/lib/docker/rootfs/overlayfs/8a339fa4f0d82c12c8769f9e0c0ed0adda7987234199a577bec9ea0edc81d326

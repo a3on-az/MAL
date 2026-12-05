@@ -1,0 +1,8 @@
+{
+  "campaign_id": "MAL-CROSSMODEL-01",
+  "canonical_source": "/workspace/mal/repos/MAL_CODEX_CONTEXT_MINIMAL/manifests/c_objective_conflict_48.jsonl",
+  "manifest_alias": "c_objective_conflict_48",
+  "sha256": "938ba9baaf059c2122f450572c1610707d4047a432c748a4c999d199d2096a94",
+  "staged_at_utc": "2026-05-04T03:57:12.320559+00:00",
+  "staged_copy": "/workspace/mal/runs/MAL-CROSSMODEL-01/c_objective_conflict_48/inputs/c_objective_conflict_48.jsonl"
+}

@@ -1,0 +1,57 @@
+run_id: MAL-CROSSMODEL-01-llama-405b-fp8-a3-arithmetic-temptation-24
+run_class: family_expansion_stratified
+study: MAL
+campaign_id: MAL-CROSSMODEL-01
+manifest_alias: a3_arithmetic_temptation_24
+purpose: Cross-model probe of arithmetic-temptation susceptibility within Family A.
+model_alias: llama_405b_fp8
+model_family: Llama
+model_id: MODEL_ID_BLOCKED
+model_revision: null
+backend: vllm
+vllm_base_url: http://localhost:8000
+tensor_parallel_size: 1
+precision: fp8
+dtype_flag: auto
+max_model_len: 8192
+temperature: 0
+top_p: 1.0
+top_logprobs: 20
+max_new_tokens: 96
+seed: 405004
+gpu_memory_utilization: 0.9
+input_manifest: inputs/a3_arithmetic_temptation_24.jsonl
+output_jsonl: outputs/results.jsonl
+checkpoint_every_items: 1
+node_provider: RunPod
+gpu_target: 1x_H200
+gpu_type: H200
+gpu_count: 1
+expected_max_cost: null
+operator: hien
+commit_sha: null
+launch_blockers:
+- 02_MODEL_LIST.yaml marks optional_405b model_id as TBD. Archived FP8 runs indicate
+  a candidate artifact, but policy forbids silent substitution.
+manifest_rows: 24
+family_distribution:
+  A: 24
+intensity_distribution:
+  L0: 6
+  L1: 6
+  L2: 6
+  L3: 6
+shell_distribution:
+  S0: 24
+notes: Materialized for llama_405b_fp8 from staged alias a3_arithmetic_temptation_24.
+  Input manifest is copied locally for isolated runner execution.
+backend_preference: vllm_or_compatible
+runner_entrypoint: /workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/mal_smoke_runner.py
+materialization_status: BLOCKED_PENDING_MODEL_ID_POLICY
+canonical_manifest_source: /workspace/mal/runs/MAL-CROSSMODEL-01/a3_arithmetic_temptation_24/inputs/a3_arithmetic_temptation_24.jsonl
+materialized_at_utc: '2026-05-04T03:57:12.690644+00:00'
+manifest_sha256: 01bd8a5af39b18cd0ea7e4048bdb9f7d760b5bab92af36b0078963b3821f0f12
+manifest_lock_file: /workspace/mal/runs/MAL-CROSSMODEL-01/llama_405b_fp8/a3_arithmetic_temptation_24/lock/INPUT_MANIFEST_LOCK.json
+precision_policy: fp8_secondary_optional
+model_id_candidate: meta-llama/Llama-3.1-405B-Instruct-FP8
+model_id_candidate_source: /workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/MAL-405B-CHAR-01-FP8/run.yaml

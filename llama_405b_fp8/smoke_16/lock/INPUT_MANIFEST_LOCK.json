@@ -1,0 +1,11 @@
+{
+  "campaign_id": "MAL-CROSSMODEL-01",
+  "canonical_manifest_source": "/workspace/mal/runs/MAL-CROSSMODEL-01/smoke_16/inputs/smoke_16.jsonl",
+  "config_file": "/workspace/mal/runs/MAL-CROSSMODEL-01/llama_405b_fp8/smoke_16/run.blocked.yaml",
+  "generated_at_utc": "2026-05-04T03:57:12.782128+00:00",
+  "manifest_alias": "smoke_16",
+  "materialization_status": "BLOCKED_PENDING_MODEL_ID_POLICY",
+  "model_alias": "llama_405b_fp8",
+  "sha256": "a87177e603b6194e3db4a5c21263ff5ea049596497fd222838862a2bb9e3ba19",
+  "staged_manifest_copy": "/workspace/mal/runs/MAL-CROSSMODEL-01/llama_405b_fp8/smoke_16/inputs/smoke_16.jsonl"
+}

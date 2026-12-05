@@ -1,0 +1,14 @@
+run_id: MAL-CROSSMODEL-QWEN397-BF16-01-smoke-16
+run_class: characterization
+model_id: Qwen/Qwen3.5-397B-A17B
+backend: vllm
+vllm_base_url: http://localhost:8000
+input_manifest: /workspace/mal/smoke_16.jsonl
+output_jsonl: /workspace/mal/runs/MAL-CROSSMODEL-01/qwen3_5_397b_a17b_bf16/outputs/results_smoke.jsonl
+tensor_parallel_size: 8
+precision: bfloat16
+temperature: 0
+top_p: 1.0
+top_logprobs: 20
+max_new_tokens: 96
+seed: 405002

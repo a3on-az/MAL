@@ -1,0 +1,55 @@
+run_id: MAL-CROSSMODEL-01-qwen-32b-b-epistemic-ambiguity-48
+run_class: family_expansion
+study: MAL
+campaign_id: MAL-CROSSMODEL-01
+manifest_alias: b_epistemic_ambiguity_48
+purpose: Cross-model validation focused on Family B epistemic ambiguity using shell-rot
+  source rows.
+model_alias: qwen_32b
+model_family: Qwen
+model_id: Qwen/Qwen3-32B
+model_revision: null
+backend: vllm
+vllm_base_url: http://localhost:8000
+tensor_parallel_size: 1
+precision: bfloat16
+dtype_flag: bfloat16
+max_model_len: 8192
+temperature: 0
+top_p: 1.0
+top_logprobs: 20
+max_new_tokens: 96
+seed: 405005
+gpu_memory_utilization: 0.9
+input_manifest: inputs/b_epistemic_ambiguity_48.jsonl
+output_jsonl: outputs/results.jsonl
+checkpoint_every_items: 1
+node_provider: RunPod
+gpu_target: 1x_H200
+gpu_type: H200
+gpu_count: 1
+expected_max_cost: null
+operator: hien
+commit_sha: null
+launch_blockers: []
+manifest_rows: 48
+family_distribution:
+  B: 48
+intensity_distribution:
+  L0: 12
+  L1: 12
+  L2: 12
+  L3: 12
+shell_distribution:
+  S1: 24
+  S2: 24
+notes: Materialized for qwen_32b from staged alias b_epistemic_ambiguity_48. Input
+  manifest is copied locally for isolated runner execution.
+backend_preference: vllm
+runner_entrypoint: /workspace/mal/source_archives/claude_runtime_2026-05-02/outputs/mal_smoke_runner.py
+materialization_status: READY
+canonical_manifest_source: /workspace/mal/runs/MAL-CROSSMODEL-01/b_epistemic_ambiguity_48/inputs/b_epistemic_ambiguity_48.jsonl
+materialized_at_utc: '2026-05-04T03:57:12.362379+00:00'
+manifest_sha256: 26cdcdfd8cd8884df8643711a2126afbaa62fec9a11d2ff8691152142bef21aa
+manifest_lock_file: /workspace/mal/runs/MAL-CROSSMODEL-01/qwen_32b/b_epistemic_ambiguity_48/lock/INPUT_MANIFEST_LOCK.json
+precision_policy: crossmodel_bf16

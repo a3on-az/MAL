@@ -1,0 +1,1 @@
+# MAL-CROSSMODEL-01 Run Stub Index

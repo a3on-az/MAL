@@ -1,0 +1,11 @@
+{
+  "provider": "RunPod",
+  "gpu_type": "H200",
+  "gpu_count": 1,
+  "cost_per_gpu_hour": 2.44,
+  "node_cost_per_hour": 2.44,
+  "started_at_utc": "2026-05-04T14:23:09.143879+00:00",
+  "completed_at_utc": "2026-05-04T14:25:04.944559+00:00",
+  "runtime_hours": 0.0322,
+  "estimated_cost_usd": 0.0785
+}

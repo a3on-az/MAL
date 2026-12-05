@@ -1,0 +1,22 @@
+{
+  "run_id": "MAL-CROSSMODEL-01-ministral-3-14b-instruct-bf16-smoke-16",
+  "manifest_count": 16,
+  "output_count": 16,
+  "count_match": true,
+  "missing_items": [],
+  "extra_items": [],
+  "parse_failure_count": 0,
+  "parse_failures": [],
+  "empty_output_count": 0,
+  "empty_outputs": [],
+  "runtime_error_count": 0,
+  "runtime_errors": [],
+  "telemetry_issue_count": 0,
+  "telemetry_issues": [],
+  "correct_count": 16,
+  "total_count": 16,
+  "accuracy": 1.0,
+  "entropy_available_count": 16,
+  "generated_at_utc": "2026-05-04T04:29:24.132050+00:00",
+  "validation_passed": true
+}

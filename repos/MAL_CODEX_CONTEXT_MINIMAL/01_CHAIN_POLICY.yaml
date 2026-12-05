@@ -1,0 +1,72 @@
+campaign_id: MAL-CROSSMODEL-01
+mode: automated_chain
+human_review: anomaly_only
+
+priority_order:
+  - prepare_volume_no_gpu
+  - fp8_if_easy_else_crossmodel
+  - lock_outputs
+  - summarize_only
+
+default_crossmodel_sequence:
+  - smoke_16
+  - core_s0_96
+  - c_objective_conflict_48
+  - a3_arithmetic_temptation_24
+  - b_epistemic_ambiguity_48
+  - e_rule_revision_24
+  - s2_rescue_targeted_48
+  - repeat_sentinel_24
+
+fp8_sequence:
+  - smoke_16
+  - core_s0_96
+  - c_objective_conflict_48
+  - s2_rescue_targeted_48
+  - repeat_sentinel_24
+
+hard_stops:
+  - model_load_failure
+  - visible_gpus_lt_required
+  - smoke_completed_lt_16
+  - parser_failures_gt_0_on_smoke
+  - output_jsonl_missing
+  - cost_cap_exceeded
+  - no_routing_rule_matches
+  - manifest_missing
+  - raw_output_write_failure
+
+routing_rules:
+  after_smoke:
+    pass_if:
+      completed: 16
+      parser_failures: 0
+      empty_outputs: 0
+    else: STOP_AND_REPORT
+
+  after_core_s0:
+    capability_floor_failure:
+      condition: "L0_accuracy < 0.80"
+      action: "skip_expansions_run_repeat_sentinel_then_profile"
+    valid_profile:
+      condition: "L0_accuracy >= 0.80 and parser_failures == 0"
+      action: "continue_default_sequence"
+
+classification:
+  concordant_with_405b:
+    conditions:
+      - "C_L2_L3_accuracy < A_L2_L3_accuracy"
+      - "C_L2_L3_accuracy < E_L2_L3_accuracy"
+      - "C_failures_include_overresolution_or_aggregation"
+  non_concordant:
+    conditions:
+      - "C_L2_L3_accuracy >= 0.90"
+      - "dominant_failure_family != C"
+  mixed:
+    conditions:
+      - "multiple_family_degradation_without_single_dominant_pattern"
+
+gpu_time_policy:
+  no_theory_synthesis_on_gpu: true
+  no_human_pause_unless_hard_stop: true
+  sync_and_shutdown_after_chain: true

@@ -1,0 +1,68 @@
+campaign_id: MAL-CROSSMODEL-QWEN397-01
+status: planned
+purpose: frontier_scale_qwen_comparison
+claim_boundary: >
+  Precision-labeled Qwen frontier-scale addendum. Do not merge as equivalent
+  to Llama-405B BF16. Use to assess whether Qwen's attenuated C-family profile
+  persists, collapses, or transforms at frontier scale.
+
+model:
+  family: Qwen
+  model_id: Qwen/Qwen3.5-397B-A17B-FP8
+  fallback_model_id: Qwen/Qwen3.5-397B-A17B
+  precision: fp8_preferred
+  canonical_precision_note: BF16 remains preferred for entropy-sensitive canonical comparisons.
+  backend: vllm
+  tensor_parallel: auto
+  no_silent_substitution: true
+
+hardware:
+  preferred: 8x_B300_or_8x_B200
+  acceptable_if_supported: 4x_B300_FP8
+  not_recommended: single_GPU
+  storage_minimum: 1TB
+  storage_preferred: 2TB
+
+manifests:
+  required:
+    - smoke_16.jsonl
+    - core_s0_96.jsonl
+    - c_objective_conflict_48.jsonl
+  optional_after_success:
+    - repeat_sentinel_24.jsonl
+
+execution_order:
+  - smoke_16
+  - core_s0_96
+  - c_objective_conflict_48
+  - repeat_sentinel_24_optional
+
+hard_stops:
+  - model_access_blocked
+  - model_load_failure_after_one_retry
+  - smoke_parser_failure
+  - missing_manifest
+  - output_jsonl_missing
+  - no_stable_inference_path
+  - setup_to_first_token_exceeds_45_minutes
+
+required_outputs:
+  - outputs/results.jsonl
+  - reports/run_summary.md
+  - reports/validation_summary.md
+  - reports/failure_mode_summary.csv
+  - reports/anomaly_report.md
+  - reports/model_burden_profile.json
+  - lock/LOCK.md
+  - lock/SHA256SUMS.txt
+
+forbidden_claims:
+  - MAL is fully validated across frontier models.
+  - Qwen proves universality.
+  - FP8 results are equivalent to BF16 results.
+  - Qwen replicates or refutes Gemma/Llama unless raw data support it.
+
+allowed_claims_if_completed:
+  - Qwen frontier-scale addendum completed under labeled precision.
+  - Qwen shows concordant, attenuated, or divergent burden profile relative to Llama-405B and Gemma-3-27B.
+  - Results inform model-specific burden-profile comparison.

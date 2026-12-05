@@ -1,0 +1,97 @@
+nohup: ignoring input
+(APIServer pid=8522) INFO 05-04 12:24:25 [utils.py:299] 
+(APIServer pid=8522) INFO 05-04 12:24:25 [utils.py:299]        █     █     █▄   ▄█
+(APIServer pid=8522) INFO 05-04 12:24:25 [utils.py:299]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.20.1
+(APIServer pid=8522) INFO 05-04 12:24:25 [utils.py:299]   █▄█▀ █     █     █     █  model   mistralai/Ministral-3-14B-Instruct-2512-BF16
+(APIServer pid=8522) INFO 05-04 12:24:25 [utils.py:299]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=8522) INFO 05-04 12:24:25 [utils.py:299] 
+(APIServer pid=8522) INFO 05-04 12:24:25 [utils.py:233] non-default args: {'model': 'mistralai/Ministral-3-14B-Instruct-2512-BF16', 'tokenizer_mode': 'mistral', 'dtype': 'bfloat16', 'max_model_len': 8192, 'config_format': 'mistral', 'load_format': 'mistral', 'gpu_memory_utilization': 0.9}
+(APIServer pid=8522) INFO 05-04 12:24:26 [config.py:303] Inferred from consolidated*.safetensors files torch.bfloat16 dtype.
+(APIServer pid=8522) INFO 05-04 12:24:43 [nixl_utils.py:20] Setting UCX_RCACHE_MAX_UNRELEASED to '1024' to avoid a rare memory leak in UCX when using NIXL.
+(APIServer pid=8522) WARNING 05-04 12:24:43 [nixl_utils.py:34] NIXL is not available
+(APIServer pid=8522) WARNING 05-04 12:24:43 [nixl_utils.py:44] NIXL agent config is not available
+(APIServer pid=8522) INFO 05-04 12:24:43 [model.py:555] Resolved architecture: PixtralForConditionalGeneration
+(APIServer pid=8522) INFO 05-04 12:24:43 [model.py:1680] Using max model len 8192
+(APIServer pid=8522) INFO 05-04 12:24:43 [scheduler.py:239] Chunked prefill is enabled with max_num_batched_tokens=8192.
+(APIServer pid=8522) INFO 05-04 12:24:43 [vllm.py:840] Asynchronous scheduling is enabled.
+(APIServer pid=8522) INFO 05-04 12:24:43 [kernel.py:205] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'])
+(EngineCore pid=9107) INFO 05-04 12:24:59 [core.py:109] Initializing a V1 LLM engine (v0.20.1) with config: model='mistralai/Ministral-3-14B-Instruct-2512-BF16', speculative_config=None, tokenizer='mistralai/Ministral-3-14B-Instruct-2512-BF16', skip_tokenizer_init=False, tokenizer_mode=mistral, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=mistral, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False), seed=0, served_model_name=mistralai/Ministral-3-14B-Instruct-2512-BF16, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::kda_attention', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 512, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native']), enable_flashinfer_autotune=True, moe_backend='auto')
+(EngineCore pid=9107) WARNING 05-04 12:25:01 [nixl_utils.py:34] NIXL is not available
+(EngineCore pid=9107) WARNING 05-04 12:25:01 [nixl_utils.py:44] NIXL agent config is not available
+(EngineCore pid=9107) INFO 05-04 12:25:01 [config.py:303] Inferred from consolidated*.safetensors files torch.bfloat16 dtype.
+(EngineCore pid=9107) INFO 05-04 12:25:03 [parallel_state.py:1402] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.19.0.2:52931 backend=nccl
+(EngineCore pid=9107) INFO 05-04 12:25:03 [parallel_state.py:1715] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A
+(EngineCore pid=9107) INFO 05-04 12:25:03 [gpu_model_runner.py:4777] Starting to load model mistralai/Ministral-3-14B-Instruct-2512-BF16...
+(EngineCore pid=9107) INFO 05-04 12:25:04 [vllm.py:840] Asynchronous scheduling is enabled.
+(EngineCore pid=9107) INFO 05-04 12:25:04 [kernel.py:205] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'])
+(EngineCore pid=9107) INFO 05-04 12:25:05 [cuda.py:368] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=9107) INFO 05-04 12:25:05 [flash_attn.py:646] Using FlashAttention version 3
+(APIServer pid=8522) Traceback (most recent call last):
+(APIServer pid=8522)   File "<frozen runpy>", line 198, in _run_module_as_main
+(APIServer pid=8522)   File "<frozen runpy>", line 88, in _run_code
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/vllm/entrypoints/openai/api_server.py", line 718, in <module>
+(APIServer pid=8522)     uvloop.run(run_server(args))
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/uvloop/__init__.py", line 92, in run
+(APIServer pid=8522)     return runner.run(wrapper())
+(APIServer pid=8522)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=8522)   File "/usr/lib/python3.11/asyncio/runners.py", line 118, in run
+(APIServer pid=8522)     return self._loop.run_until_complete(task)
+(APIServer pid=8522)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=8522)   File "uvloop/loop.pyx", line 1512, in uvloop.loop.Loop.run_until_complete
+(APIServer pid=8522)   File "uvloop/loop.pyx", line 1505, in uvloop.loop.Loop.run_until_complete
+(APIServer pid=8522)   File "uvloop/loop.pyx", line 1379, in uvloop.loop.Loop.run_forever
+(APIServer pid=8522)   File "uvloop/loop.pyx", line 557, in uvloop.loop.Loop._run
+(APIServer pid=8522)   File "uvloop/loop.pyx", line 476, in uvloop.loop.Loop._on_idle
+(APIServer pid=8522)   File "uvloop/cbhandles.pyx", line 83, in uvloop.loop.Handle._run
+(APIServer pid=8522)   File "uvloop/cbhandles.pyx", line 61, in uvloop.loop.Handle._run
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/uvloop/__init__.py", line 48, in wrapper
+(APIServer pid=8522)     return await main
+(APIServer pid=8522)            ^^^^^^^^^^
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/vllm/entrypoints/openai/api_server.py", line 678, in run_server
+(APIServer pid=8522)     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/vllm/entrypoints/openai/api_server.py", line 692, in run_server_worker
+(APIServer pid=8522)     async with build_async_engine_client(
+(APIServer pid=8522)   File "/usr/lib/python3.11/contextlib.py", line 210, in __aenter__
+(APIServer pid=8522)     return await anext(self.gen)
+(APIServer pid=8522)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/vllm/entrypoints/openai/api_server.py", line 100, in build_async_engine_client
+(APIServer pid=8522)     async with build_async_engine_client_from_engine_args(
+(APIServer pid=8522)   File "/usr/lib/python3.11/contextlib.py", line 210, in __aenter__
+(APIServer pid=8522)     return await anext(self.gen)
+(APIServer pid=8522)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/vllm/entrypoints/openai/api_server.py", line 136, in build_async_engine_client_from_engine_args
+(APIServer pid=8522)     async_llm = AsyncLLM.from_vllm_config(
+(APIServer pid=8522)                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/vllm/v1/engine/async_llm.py", line 217, in from_vllm_config
+(APIServer pid=8522)     return cls(
+(APIServer pid=8522)            ^^^^
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/vllm/v1/engine/async_llm.py", line 146, in __init__
+(APIServer pid=8522)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=8522)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=8522)     return func(*args, **kwargs)
+(APIServer pid=8522)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/vllm/v1/engine/core_client.py", line 130, in make_async_mp_client
+(APIServer pid=8522)     return AsyncMPClient(*client_args)
+(APIServer pid=8522)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=8522)     return func(*args, **kwargs)
+(APIServer pid=8522)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/vllm/v1/engine/core_client.py", line 900, in __init__
+(APIServer pid=8522)     super().__init__(
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/vllm/v1/engine/core_client.py", line 581, in __init__
+(APIServer pid=8522)     if not sync_input_socket.poll(
+(APIServer pid=8522)            ^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/zmq/sugar/socket.py", line 1062, in poll
+(APIServer pid=8522)     evts = dict(p.poll(timeout))
+(APIServer pid=8522)                 ^^^^^^^^^^^^^^^
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/zmq/sugar/poll.py", line 106, in poll
+(APIServer pid=8522)     return zmq_poll(self.sockets, timeout=timeout)
+(APIServer pid=8522)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=8522)   File "zmq/backend/cython/_zmq.py", line 1680, in zmq.backend.cython._zmq.zmq_poll
+(APIServer pid=8522)   File "zmq/backend/cython/_zmq.py", line 179, in zmq.backend.cython._zmq._check_rc
+(APIServer pid=8522)   File "/workspace/venvs/mal/lib/python3.11/site-packages/vllm/entrypoints/openai/api_server.py", line 564, in signal_handler
+(APIServer pid=8522)     raise KeyboardInterrupt("terminated")
+(APIServer pid=8522) KeyboardInterrupt: terminated
+/usr/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
